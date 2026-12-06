@@ -46,6 +46,23 @@ from .sliding_window.sliding_window_algs import (
     ConnectivityIndex,
     ConnectivityIndexHabPatch
 )
+from .patch_algs import (
+    DistanceToBorderVector,
+    DistanceToBorderRaster,
+    LabelPatches,
+    PatchSizeRaster,
+    ExtractPatchesR)
+from .qualif_algs import (
+    AgregateCriterias,
+    ExtractPatchesV,
+    ExtractPatchesRV,
+    ClassifySymbology,
+    CompactnessAlg,
+    DistanceAlg,
+    PatchAreaV,
+    ReachableSurface,
+    RelativeSurfaceVR,
+    ShannonDiversityIndex)
 
 class MitiConnectProvider(GraphabProvider):
 
@@ -58,6 +75,29 @@ class MitiConnectProvider(GraphabProvider):
             CreateGraph(self.plugin),
             CalculateLocalMetric(self.plugin),
             CalculateGlobalMetric(self.plugin)]
+        # Qualif algs
+        self.alglist += [
+            # Patch algs
+            DistanceToBorderRaster(),
+            LabelPatches(),
+            PatchSizeRaster(),
+            PatchAreaWindow(),
+            PatchSizeWindowRedistrib(),
+            ConnectivityIndex(),
+            QuantileDistance(),
+            NeighboursCount(),
+            ExtractPatchesR(),
+            ExtractPatchesRV(),
+            ExtractPatchesV(),
+            # Qualif algs
+            AgregateCriterias(),
+            CompactnessAlg(),
+            ClassifySymbology(),
+            DistanceAlg(),
+            PatchAreaV(),
+            ReachableSurface(),
+            RelativeSurfaceVR(),
+            ShannonDiversityIndex()]
         if SCIPY_IMPORT_OK:
             self.alglist += [
                 NeighboursCount(),

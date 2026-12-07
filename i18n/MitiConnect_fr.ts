@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
 <TS version="2.1" language="fr">
 <context>
@@ -10,12 +10,12 @@
     </message>
     <message>
         <location filename="../qgis_lib_mc/feedbacks.py" line="93"/>
-        <source>Name '</source>
+        <source>Name &apos;</source>
         <translation>Le nom '</translation>
     </message>
     <message>
         <location filename="../qgis_lib_mc/feedbacks.py" line="95"/>
-        <source>' is not alphanumeric</source>
+        <source>&apos; is not alphanumeric</source>
         <translation>' n'est pas alphanumérique</translation>
     </message>
 </context>
@@ -154,7 +154,7 @@
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="442"/>
         <source>Isolation index inspired from Hanski incidence function model.</source>
-        <translation type="unfinished"/>
+        <translation>Indice d'isolement inspiré du modèle de fonction d'incidence de Hanski.</translation>
     </message>
 </context>
 <context>
@@ -166,17 +166,17 @@
     </message>
     <message>
         <location filename="../miti_connect_dialog.py" line="188"/>
-        <source>Project name '</source>
+        <source>Project name &apos;</source>
         <translation type="obsolete">Le nom du projet '</translation>
     </message>
     <message>
         <location filename="../miti_connect_dialog.py" line="188"/>
-        <source>Directory '</source>
+        <source>Directory &apos;</source>
         <translation type="obsolete">Le dossier '</translation>
     </message>
     <message>
         <location filename="../miti_connect_dialog.py" line="213"/>
-        <source>Project name '{}' contains invalid characters</source>
+        <source>Project name &apos;{}&apos; contains invalid characters</source>
         <translation>Le nom du projet '{}' contient des caractères invalides</translation>
     </message>
 </context>
@@ -251,7 +251,7 @@
     </message>
     <message>
         <location filename="../algs/patch_algs.py" line="384"/>
-        <source>Land use values (separated by ';')</source>
+        <source>Land use values (separated by &apos;;&apos;)</source>
         <translation>Valeurs d'occupation du sol (séparées par des ';')</translation>
     </message>
     <message>
@@ -279,7 +279,7 @@
     </message>
     <message>
         <location filename="../algs/qualif_algs.py" line="189"/>
-        <source>Land use values (separated by ';')</source>
+        <source>Land use values (separated by &apos;;&apos;)</source>
         <translation>Valeurs d'occupation du sol (séparées par des ';')</translation>
     </message>
     <message>
@@ -298,37 +298,37 @@
     <message>
         <location filename="../algs/qualif_algs.py" line="73"/>
         <source>Extract patches (Vector to Vector)</source>
-        <translation type="unfinished"/>
+        <translation>Extraire les patchs (Vecteur vers Vecteur)</translation>
     </message>
     <message>
         <location filename="../algs/qualif_algs.py" line="82"/>
         <source>Input layer</source>
-        <translation type="unfinished">Couche d'entrée</translation>
+        <translation>Couche d'entrée</translation>
     </message>
     <message>
         <location filename="../algs/qualif_algs.py" line="86"/>
         <source>Field</source>
-        <translation type="unfinished">Champ</translation>
+        <translation>Champ</translation>
     </message>
     <message>
         <location filename="../algs/qualif_algs.py" line="94"/>
-        <source>Field values (separated by ';')</source>
-        <translation type="unfinished"/>
+        <source>Field values (separated by &apos;;&apos;)</source>
+        <translation>Valeurs du champ (séparées par des ';')</translation>
     </message>
     <message>
         <location filename="../algs/qualif_algs.py" line="99"/>
         <source>Patch minimum surface (square meters)</source>
-        <translation type="unfinished"/>
+        <translation>Surface minimale des patchs (mètres carrés)</translation>
     </message>
     <message>
         <location filename="../algs/qualif_algs.py" line="105"/>
         <source>Expansion erosion buffer value</source>
-        <translation type="unfinished"/>
+        <translation>Valeur de la zone tampon d'expansion/érosion</translation>
     </message>
     <message>
         <location filename="../algs/qualif_algs.py" line="111"/>
         <source>Output layer</source>
-        <translation type="unfinished"/>
+        <translation>Couche de sortie</translation>
     </message>
 </context>
 <context>
@@ -416,18 +416,18 @@
     <message>
         <location filename="../steps/data.py" line="542"/>
         <source>Imports</source>
-        <translation/>
+        <translation></translation>
     </message>
 </context>
 <context>
     <name>LaunchConnector</name>
     <message>
-        <location filename="../steps/launches.py" line="1116"/>
+        <location filename="../steps/launches.py" line="1125"/>
         <source>Command </source>
         <translation>La commande </translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="1118"/>
+        <location filename="../steps/launches.py" line="1127"/>
         <source> does not exist, please install Java first</source>
         <translation> n'existe pas, veuillez installer Java</translation>
     </message>
@@ -435,32 +435,32 @@
 <context>
     <name>LaunchModel</name>
     <message>
-        <location filename="../steps/launches.py" line="598"/>
+        <location filename="../steps/launches.py" line="607"/>
         <source>No friction value assigned to classes </source>
         <translation>Pas de valeurs de friction associées aux classes </translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="944"/>
+        <location filename="../steps/launches.py" line="953"/>
         <source>Scenario</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="945"/>
+        <location filename="../steps/launches.py" line="954"/>
         <source>Specie</source>
         <translation>Espèce</translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="946"/>
+        <location filename="../steps/launches.py" line="955"/>
         <source>Extent</source>
         <translation>Emprise</translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="947"/>
+        <location filename="../steps/launches.py" line="956"/>
         <source>Dispersal capacity</source>
         <translation>Capacité de dispersion</translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="407"/>
+        <location filename="../steps/launches.py" line="408"/>
         <source>Could not find layer for linkset </source>
         <translation>La couche n'existe pas pour le jeu de lien </translation>
     </message>
@@ -475,24 +475,29 @@
         <translation type="obsolete">, assurez-vous que le graphe correspondant a bien été créé pour l'élément </translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="816"/>
+        <location filename="../steps/launches.py" line="825"/>
         <source>Could not find graph </source>
         <translation>Impossible de trouver le graphe </translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="818"/>
+        <location filename="../steps/launches.py" line="827"/>
         <source>, please ensure step 5 has been launched before</source>
         <translation>, assurez-vous que l'étape 5 a bien été lancée auparavant</translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="409"/>
+        <location filename="../steps/launches.py" line="410"/>
         <source>, please ensure graphab project and linkset have been created for item </source>
         <translation>, assurez-vous que le projet graphab et le jeu de lien ont bien été créés pour l'objet </translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="811"/>
+        <location filename="../steps/launches.py" line="820"/>
         <source>Could not find Graphab project for graph {}</source>
         <translation>Impossible de trouver le projet Graphab pour le graphe {}</translation>
+    </message>
+    <message>
+        <location filename="../steps/launches.py" line="506"/>
+        <source>No Graphab project found for linkset</source>
+        <translation>Aucun projet Graphab trouvé pour le jeu de liens</translation>
     </message>
 </context>
 <context>
@@ -504,7 +509,7 @@
     </message>
     <message>
         <location filename="../qgis_lib_mc/abstract_model.py" line="1692"/>
-        <source>Model saved into file '</source>
+        <source>Model saved into file &apos;</source>
         <translation>Modèle enregistré dans le fichier '</translation>
     </message>
     <message>
@@ -528,7 +533,7 @@
     <message>
         <location filename="../miti_connect.py" line="173"/>
         <source>&amp;MitiConnect</source>
-        <translation/>
+        <translation></translation>
     </message>
 </context>
 <context>
@@ -564,7 +569,7 @@
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1477"/>
         <source>MitiConnect</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1479"/>
@@ -599,7 +604,7 @@
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1565"/>
         <source>...</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1484"/>
@@ -629,7 +634,7 @@
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1490"/>
         <source>Projection</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1491"/>
@@ -689,7 +694,7 @@
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1503"/>
         <source>Classes</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1504"/>
@@ -719,7 +724,7 @@
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1509"/>
         <source>Friction</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1510"/>
@@ -739,12 +744,12 @@
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1513"/>
         <source>4 - Friction</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1514"/>
         <source>Scenarios</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1464"/>
@@ -774,7 +779,7 @@
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1519"/>
         <source>5 - Scenarios</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1520"/>
@@ -819,7 +824,7 @@
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1530"/>
         <source>2 - Friction</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1540"/>
@@ -834,17 +839,17 @@
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1546"/>
         <source>F</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1547"/>
         <source>IF</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1544"/>
         <source>BC</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1553"/>
@@ -854,22 +859,22 @@
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1554"/>
         <source>PC</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1555"/>
         <source>EC</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1556"/>
         <source>IIC</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1527"/>
         <source>Graphab</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1531"/>
@@ -938,7 +943,7 @@
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1439"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Welcome in MitiConnect !&lt;/p&gt;&lt;p&gt;Homepage: &lt;a href="https://github.com/MathieuChailloux/MitiConnect"&gt;&lt;span style=" text-decoration: underline; color:#0000ff;"&gt;https://github.com/MathieuChailloux/MitiConnect&lt;/span&gt;&lt;/a&gt;&lt;br/&gt;Video tutorials : &lt;a href="https://www.youtube.com/playlist?list=PLTT27q-Qtk3rTeXq1mjfxtyD_wA6phvTr"&gt;&lt;span style=" text-decoration: underline; color:#0000ff;"&gt;https://www.youtube.com/playlist?list=PLTT27q-Qtk3rTeXq1mjfxtyD_wA6phvTr&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Configuration should be frequently saved (buttons &lt;/span&gt;&lt;img src=":/plugins/BioDispersal/icons/mActionFileSaveAs.svg"/&gt;&lt;span style=" font-weight:600;"&gt;, &lt;/span&gt;&lt;img src=":/plugins/BioDispersal/icons/mActionFileSave.svg"/&gt;&lt;span style=" font-weight:600;"&gt; in top left corner).&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Welcome in MitiConnect !&lt;/p&gt;&lt;p&gt;Homepage: &lt;a href=&quot;https://github.com/MathieuChailloux/MitiConnect&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;https://github.com/MathieuChailloux/MitiConnect&lt;/span&gt;&lt;/a&gt;&lt;br/&gt;Video tutorials : &lt;a href=&quot;https://www.youtube.com/playlist?list=PLTT27q-Qtk3rTeXq1mjfxtyD_wA6phvTr&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;https://www.youtube.com/playlist?list=PLTT27q-Qtk3rTeXq1mjfxtyD_wA6phvTr&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Configuration should be frequently saved (buttons &lt;/span&gt;&lt;img src=&quot;:/plugins/BioDispersal/icons/mActionFileSaveAs.svg&quot;/&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;, &lt;/span&gt;&lt;img src=&quot;:/plugins/BioDispersal/icons/mActionFileSave.svg&quot;/&gt;&lt;span style=&quot; font-weight:600;&quot;&gt; in top left corner).&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="obsolete">&amp;lt;html&amp;gt;&amp;lt;head/&amp;gt;&amp;lt;body&amp;gt;&amp;lt;p&amp;gt;Bienvenue dans MitiConnect !&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Page d'accueil: &amp;lt;a href='https://github.com/MathieuChailloux/MitiConnect'&amp;gt;&amp;lt;span style=' text-decoration: underline; color:#0000ff;'&amp;gt;https://github.com/MathieuChailloux/MitiConnect&amp;lt;/span&amp;gt;&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;Tutoriels vidéo : &amp;lt;a href='https://www.youtube.com/playlist?list=PLTT27q-Qtk3rTeXq1mjfxtyD_wA6phvTr'&amp;gt;&amp;lt;span style=' text-decoration: underline; color:#0000ff;'&amp;gt;https://www.youtube.com/playlist?list=PLTT27q-Qtk3rTeXq1mjfxtyD_wA6phvTr&amp;lt;/span&amp;gt;&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;span style=' font-weight:600;'&amp;gt;Pensez à sauvergarder régulièrement la configuration (boutons &amp;lt;/span&amp;gt;&amp;lt;img src=':/plugins/BioDispersal/icons/mActionFileSaveAs.svg'/&amp;gt;&amp;lt;span style=' font-weight:600;'&amp;gt;, &amp;lt;/span&amp;gt;&amp;lt;img src=':/plugins/BioDispersal/icons/mActionFileSave.svg'/&amp;gt;&amp;lt;span style=' font-weight:600;'&amp;gt; en haut à gauche).&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;/body&amp;gt;&amp;lt;/html&amp;gt;</translation>
     </message>
     <message>
@@ -963,17 +968,17 @@
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1442"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Welcome in MitiConnect !&lt;/p&gt;&lt;p&gt;Homepage: &lt;a href="https://github.com/MathieuChailloux/MitiConnect/blob/main/README.md"&gt;&lt;span style=" text-decoration: underline; color:#0000ff;"&gt;https://github.com/MathieuChailloux/MitiConnect/blob/main/README.md&lt;/span&gt;&lt;/a&gt;&lt;br/&gt;Video tutorials : &lt;a href="https://www.youtube.com/playlist?list=PLTT27q-Qtk3rTeXq1mjfxtyD_wA6phvTr"&gt;&lt;span style=" text-decoration: underline; color:#0000ff;"&gt;https://www.youtube.com/playlist?list=PLTT27q-Qtk3rTeXq1mjfxtyD_wA6phvTr&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Configuration should be frequently saved (buttons &lt;/span&gt;&lt;img src=":/plugins/BioDispersal/icons/mActionFileSaveAs.svg"/&gt;&lt;span style=" font-weight:600;"&gt;, &lt;/span&gt;&lt;img src=":/plugins/BioDispersal/icons/mActionFileSave.svg"/&gt;&lt;span style=" font-weight:600;"&gt; in top left corner).&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Welcome in MitiConnect !&lt;/p&gt;&lt;p&gt;Homepage: &lt;a href=&quot;https://github.com/MathieuChailloux/MitiConnect/blob/main/README.md&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;https://github.com/MathieuChailloux/MitiConnect/blob/main/README.md&lt;/span&gt;&lt;/a&gt;&lt;br/&gt;Video tutorials : &lt;a href=&quot;https://www.youtube.com/playlist?list=PLTT27q-Qtk3rTeXq1mjfxtyD_wA6phvTr&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;https://www.youtube.com/playlist?list=PLTT27q-Qtk3rTeXq1mjfxtyD_wA6phvTr&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Configuration should be frequently saved (buttons &lt;/span&gt;&lt;img src=&quot;:/plugins/BioDispersal/icons/mActionFileSaveAs.svg&quot;/&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;, &lt;/span&gt;&lt;img src=&quot;:/plugins/BioDispersal/icons/mActionFileSave.svg&quot;/&gt;&lt;span style=&quot; font-weight:600;&quot;&gt; in top left corner).&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="obsolete">&amp;lt;html&amp;gt;&amp;lt;head/&amp;gt;&amp;lt;body&amp;gt;&amp;lt;p&amp;gt;Bienvenue dans MitiConnect !&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Page d'accueil: &amp;lt;a href='https://github.com/MathieuChailloux/MitiConnect/blob/main/README_fr.md'&amp;gt;&amp;lt;span style=' text-decoration: underline; color:#0000ff;'&amp;gt;https://github.com/MathieuChailloux/MitiConnect/blob/main/README_fr.md&amp;lt;/span&amp;gt;&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;Tutoriels vidéo : &amp;lt;a href='https://www.youtube.com/playlist?list=PLTT27q-Qtk3rTeXq1mjfxtyD_wA6phvTr'&amp;gt;&amp;lt;span style=' text-decoration: underline; color:#0000ff;'&amp;gt;https://www.youtube.com/playlist?list=PLTT27q-Qtk3rTeXq1mjfxtyD_wA6phvTr&amp;lt;/span&amp;gt;&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;span style=' font-weight:600;'&amp;gt;Pensez à sauvergarder régulièrement la configuration (boutons &amp;lt;/span&amp;gt;&amp;lt;img src=':/plugins/BioDispersal/icons/mActionFileSaveAs.svg'/&amp;gt;&amp;lt;span style=' font-weight:600;'&amp;gt;, &amp;lt;/span&amp;gt;&amp;lt;img src=':/plugins/BioDispersal/icons/mActionFileSave.svg'/&amp;gt;&amp;lt;span style=' font-weight:600;'&amp;gt; en haut à gauche).&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;/body&amp;gt;&amp;lt;/html&amp;gt;</translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1444"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Welcome in MitiConnect !&lt;/p&gt;&lt;p&gt;Homepage: &lt;a href="https://github.com/MathieuChailloux/MitiConnect/blob/main/docs/draft/README.md"&gt;&lt;span style=" text-decoration: underline; color:#0000ff;"&gt;https://github.com/MathieuChailloux/MitiConnect/blob/main/docs/draft/README.md&lt;/span&gt;&lt;/a&gt;&lt;br/&gt;Video tutorials : &lt;a href="https://www.youtube.com/playlist?list=PLh9oFe6PuPCUC2RQcDhRgl9oGP0tj91sv"&gt;&lt;span style=" text-decoration: underline; color:#0000ff;"&gt;https://www.youtube.com/playlist?list=PLh9oFe6PuPCUC2RQcDhRgl9oGP0tj91sv&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Configuration should be frequently saved (buttons &lt;/span&gt;&lt;img src=":/plugins/BioDispersal/icons/mActionFileSaveAs.svg"/&gt;&lt;span style=" font-weight:600;"&gt;, &lt;/span&gt;&lt;img src=":/plugins/BioDispersal/icons/mActionFileSave.svg"/&gt;&lt;span style=" font-weight:600;"&gt; in top left corner).&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Welcome in MitiConnect !&lt;/p&gt;&lt;p&gt;Homepage: &lt;a href=&quot;https://github.com/MathieuChailloux/MitiConnect/blob/main/docs/draft/README.md&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;https://github.com/MathieuChailloux/MitiConnect/blob/main/docs/draft/README.md&lt;/span&gt;&lt;/a&gt;&lt;br/&gt;Video tutorials : &lt;a href=&quot;https://www.youtube.com/playlist?list=PLh9oFe6PuPCUC2RQcDhRgl9oGP0tj91sv&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;https://www.youtube.com/playlist?list=PLh9oFe6PuPCUC2RQcDhRgl9oGP0tj91sv&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Configuration should be frequently saved (buttons &lt;/span&gt;&lt;img src=&quot;:/plugins/BioDispersal/icons/mActionFileSaveAs.svg&quot;/&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;, &lt;/span&gt;&lt;img src=&quot;:/plugins/BioDispersal/icons/mActionFileSave.svg&quot;/&gt;&lt;span style=&quot; font-weight:600;&quot;&gt; in top left corner).&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="obsolete">&amp;lt;html&amp;gt;&amp;lt;head/&amp;gt;&amp;lt;body&amp;gt;&amp;lt;p&amp;gt;Bienvenue dans MitiConnect !&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Page d'accueil: &amp;lt;a href='https://github.com/MathieuChailloux/MitiConnect/blob/main/docs/drafts/README_fr.md'&amp;gt;&amp;lt;span style=' text-decoration: underline; color:#0000ff;'&amp;gt;https://github.com/MathieuChailloux/MitiConnect/blob/main/docs/drafts/README_fr.md&amp;lt;/span&amp;gt;&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;Tutoriels vidéo : &amp;lt;a href='https://www.youtube.com/playlist?list=PLh9oFe6PuPCUC2RQcDhRgl9oGP0tj91sv'&amp;gt;&amp;lt;span style=' text-decoration: underline; color:#0000ff;'&amp;gt;https://www.youtube.com/playlist?list=PLh9oFe6PuPCUC2RQcDhRgl9oGP0tj91sv&amp;lt;/span&amp;gt;&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;span style=' font-weight:600;'&amp;gt;Pensez à sauvergarder régulièrement la configuration (boutons &amp;lt;/span&amp;gt;&amp;lt;img src=':/plugins/BioDispersal/icons/mActionFileSaveAs.svg'/&amp;gt;&amp;lt;span style=' font-weight:600;'&amp;gt;, &amp;lt;/span&amp;gt;&amp;lt;img src=':/plugins/BioDispersal/icons/mActionFileSave.svg'/&amp;gt;&amp;lt;span style=' font-weight:600;'&amp;gt; en haut à gauche).&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;/body&amp;gt;&amp;lt;/html&amp;gt;</translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1491"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Welcome in MitiConnect !&lt;/p&gt;&lt;p&gt;Homepage: &lt;a href="https://github.com/MathieuChailloux/MitiConnect/blob/main/docs/draft/README.md"&gt;&lt;span style=" text-decoration: underline; color:#0000ff;"&gt;https://github.com/MathieuChailloux/MitiConnect/blob/main/docs/draft/README.md&lt;/span&gt;&lt;/a&gt;&lt;br/&gt;Video tutorials: &lt;a href="https://www.youtube.com/watch?v=uhbXupWRqGk"&gt;&lt;span style=" text-decoration: underline; color:#0000ff;"&gt;https://www.youtube.com/watch?v=uhbXupWRqGk&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Configuration should be frequently saved (buttons &lt;/span&gt;&lt;img src=":/plugins/BioDispersal/icons/mActionFileSaveAs.svg"/&gt;&lt;span style=" font-weight:600;"&gt;, &lt;/span&gt;&lt;img src=":/plugins/BioDispersal/icons/mActionFileSave.svg"/&gt;&lt;span style=" font-weight:600;"&gt; in top left corner).&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Welcome in MitiConnect !&lt;/p&gt;&lt;p&gt;Homepage: &lt;a href=&quot;https://github.com/MathieuChailloux/MitiConnect/blob/main/docs/draft/README.md&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;https://github.com/MathieuChailloux/MitiConnect/blob/main/docs/draft/README.md&lt;/span&gt;&lt;/a&gt;&lt;br/&gt;Video tutorials: &lt;a href=&quot;https://www.youtube.com/watch?v=uhbXupWRqGk&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;https://www.youtube.com/watch?v=uhbXupWRqGk&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Configuration should be frequently saved (buttons &lt;/span&gt;&lt;img src=&quot;:/plugins/BioDispersal/icons/mActionFileSaveAs.svg&quot;/&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;, &lt;/span&gt;&lt;img src=&quot;:/plugins/BioDispersal/icons/mActionFileSave.svg&quot;/&gt;&lt;span style=&quot; font-weight:600;&quot;&gt; in top left corner).&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="obsolete">&amp;lt;html&amp;gt;&amp;lt;head/&amp;gt;&amp;lt;body&amp;gt;&amp;lt;p&amp;gt;Bienvenue dans MitiConnect !&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Page d'accueil: &amp;lt;a href='https://github.com/MathieuChailloux/MitiConnect/blob/main/docs/drafts/README_fr.md'&amp;gt;&amp;lt;span style=' text-decoration: underline; color:#0000ff;'&amp;gt;https://github.com/MathieuChailloux/MitiConnect/blob/main/docs/fr/README_fr.md&amp;lt;/span&amp;gt;&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;Tutoriels vidéo : &amp;lt;a href='https://www.youtube.com/playlist?list=PLh9oFe6PuPCUC2RQcDhRgl9oGP0tj91sv'&amp;gt;&amp;lt;span style=' text-decoration: underline; color:#0000ff;'&amp;gt;https://www.youtube.com/playlist?list=PLh9oFe6PuPCUC2RQcDhRgl9oGP0tj91sv&amp;lt;/span&amp;gt;&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;span style=' font-weight:600;'&amp;gt;Pensez à sauvergarder régulièrement la configuration (boutons &amp;lt;/span&amp;gt;&amp;lt;img src=':/plugins/BioDispersal/icons/mActionFileSaveAs.svg'/&amp;gt;&amp;lt;span style=' font-weight:600;'&amp;gt;, &amp;lt;/span&amp;gt;&amp;lt;img src=':/plugins/BioDispersal/icons/mActionFileSave.svg'/&amp;gt;&amp;lt;span style=' font-weight:600;'&amp;gt; en haut à gauche).&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;/body&amp;gt;&amp;lt;/html&amp;gt;</translation>
     </message>
     <message>
@@ -1004,61 +1009,75 @@
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1545"/>
         <source>CF</source>
-        <translation type="unfinished"/>
+        <translation>CF</translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1548"/>
         <source>CC</source>
-        <translation type="unfinished"/>
+        <translation>CC</translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1549"/>
         <source>CCe</source>
-        <translation type="unfinished"/>
+        <translation>CCe</translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1550"/>
         <source>CCor</source>
-        <translation type="unfinished"/>
+        <translation>CCor</translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1551"/>
         <source>Dg</source>
-        <translation type="unfinished"/>
+        <translation>Dg</translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1552"/>
         <source>Ec</source>
-        <translation type="unfinished"/>
+        <translation>Ec</translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1491"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Welcome in MitiConnect !&lt;/p&gt;&lt;p&gt;Homepage: &lt;a href="https://github.com/MathieuChailloux/MitiConnect/blob/main/README.md"&gt;&lt;span style=" text-decoration: underline; color:#0000ff;"&gt;https://github.com/MathieuChailloux/MitiConnect/blob/main/README.md&lt;/span&gt;&lt;/a&gt;&lt;br/&gt;Video tutorials: &lt;a href="https://www.youtube.com/watch?v=uhbXupWRqGk"&gt;&lt;span style=" text-decoration: underline; color:#0000ff;"&gt;https://www.youtube.com/watch?v=uhbXupWRqGk&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Configuration should be frequently saved (buttons &lt;/span&gt;&lt;img src=":/plugins/BioDispersal/icons/mActionFileSaveAs.svg"/&gt;&lt;span style=" font-weight:600;"&gt;, &lt;/span&gt;&lt;img src=":/plugins/BioDispersal/icons/mActionFileSave.svg"/&gt;&lt;span style=" font-weight:600;"&gt; in top left corner).&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Welcome in MitiConnect !&lt;/p&gt;&lt;p&gt;Homepage: &lt;a href=&quot;https://github.com/MathieuChailloux/MitiConnect/blob/main/README.md&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;https://github.com/MathieuChailloux/MitiConnect/blob/main/README.md&lt;/span&gt;&lt;/a&gt;&lt;br/&gt;Video tutorials: &lt;a href=&quot;https://www.youtube.com/watch?v=uhbXupWRqGk&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;https://www.youtube.com/watch?v=uhbXupWRqGk&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Configuration should be frequently saved (buttons &lt;/span&gt;&lt;img src=&quot;:/plugins/BioDispersal/icons/mActionFileSaveAs.svg&quot;/&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;, &lt;/span&gt;&lt;img src=&quot;:/plugins/BioDispersal/icons/mActionFileSave.svg&quot;/&gt;&lt;span style=&quot; font-weight:600;&quot;&gt; in top left corner).&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="obsolete">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bienvenue dans MitiConnect !&lt;/p&gt;&lt;p&gt;Page d'accueil: &lt;a href='https://trameverteetbleue.fr/miticonnect'&gt;&lt;span style=' text-decoration: underline; color:#0000ff;'&gt;https://trameverteetbleue.fr/miticonnect&lt;/span&gt;&lt;/a&gt;&lt;br/&gt;Tutoriels vidéo : &lt;a href='https://vimeo.com/922467098'&gt;&lt;span style=' text-decoration: underline; color:#0000ff;'&gt;https://vimeo.com/922467098&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=' font-weight:600;'&gt;Pensez à sauvergarder régulièrement la configuration (boutons &lt;/span&gt;&lt;img src=':/plugins/BioDispersal/icons/mActionFileSaveAs.svg'/&gt;&lt;span style=' font-weight:600;'&gt;, &lt;/span&gt;&lt;img src=':/plugins/BioDispersal/icons/mActionFileSave.svg'/&gt;&lt;span style=' font-weight:600;'&gt; en haut à gauche).&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1485"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Welcome in MitiConnect !&lt;/p&gt;&lt;p&gt;Homepage: &lt;a href="https://github.com/MathieuChailloux/MitiConnect/blob/main/README.md"&gt;&lt;span style=" text-decoration: underline; color:#0000ff;"&gt;https://github.com/MathieuChailloux/MitiConnect/blob/main/README.md&lt;/span&gt;&lt;/a&gt;&lt;br/&gt;Video tutorials: &lt;a href="https://www.youtube.com/watch?v=uhbXupWRqGk"&gt;&lt;span style=" text-decoration: underline; color:#0000ff;"&gt;https://www.youtube.com/watch?v=uhbXupWRqGk&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Configuration should be frequently saved (buttons &lt;/span&gt;&lt;img src=":/plugins/MitiConnect/icons/mActionFileSaveAs.svg"/&gt;&lt;span style=" font-weight:600;"&gt;, &lt;/span&gt;&lt;img src=":/plugins/MitiConnect/icons/mActionFileSave.svg"/&gt;&lt;span style=" font-weight:600;"&gt; in top left corner).&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Welcome in MitiConnect !&lt;/p&gt;&lt;p&gt;Homepage: &lt;a href=&quot;https://github.com/MathieuChailloux/MitiConnect/blob/main/README.md&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;https://github.com/MathieuChailloux/MitiConnect/blob/main/README.md&lt;/span&gt;&lt;/a&gt;&lt;br/&gt;Video tutorials: &lt;a href=&quot;https://www.youtube.com/watch?v=uhbXupWRqGk&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;https://www.youtube.com/watch?v=uhbXupWRqGk&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Configuration should be frequently saved (buttons &lt;/span&gt;&lt;img src=&quot;:/plugins/MitiConnect/icons/mActionFileSaveAs.svg&quot;/&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;, &lt;/span&gt;&lt;img src=&quot;:/plugins/MitiConnect/icons/mActionFileSave.svg&quot;/&gt;&lt;span style=&quot; font-weight:600;&quot;&gt; in top left corner).&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bienvenue dans MitiConnect !&lt;/p&gt;&lt;p&gt;Page d'accueil : &lt;a href=&quot;https://github.com/MathieuChailloux/MitiConnect/blob/main/README.md&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;https://github.com/MathieuChailloux/MitiConnect/blob/main/README.md&lt;/span&gt;&lt;/a&gt;&lt;br/&gt;Tutoriels vidéo : &lt;a href=&quot;https://www.youtube.com/watch?v=uhbXupWRqGk&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;https://www.youtube.com/watch?v=uhbXupWRqGk&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Pensez à sauvegarder régulièrement la configuration (boutons &lt;/span&gt;&lt;img src=&quot;:/plugins/MitiConnect/icons/mActionFileSaveAs.svg&quot;/&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;, &lt;/span&gt;&lt;img src=&quot;:/plugins/MitiConnect/icons/mActionFileSave.svg&quot;/&gt;&lt;span style=&quot; font-weight:600;&quot;&gt; en haut à gauche).&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1567"/>
-        <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Ubuntu'; font-size:10pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:14pt; font-weight:600;"&gt;Nom étape&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;Description générale&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;Ceci est une description générale&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;Description détaillée&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:14pt; font-weight:600;"&gt;  &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-style:italic;"&gt;param1&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt; : description du param 1&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:14pt; font-weight:600;"&gt;  &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-style:italic;"&gt;param2&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt; : description du param 2&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:14pt; font-weight:600;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;Ceci est un test&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"/>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Ubuntu'; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:14pt; font-weight:600;&quot;&gt;Nom étape&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-weight:600;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-weight:600;&quot;&gt;Description générale&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-weight:600;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:8pt;&quot;&gt;Ceci est une description générale&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-weight:600;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-weight:600;&quot;&gt;Description détaillée&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:14pt; font-weight:600;&quot;&gt;  &lt;/span&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:8pt; font-style:italic;&quot;&gt;param1&lt;/span&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:8pt;&quot;&gt; : description du param 1&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:14pt; font-weight:600;&quot;&gt;  &lt;/span&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:8pt; font-style:italic;&quot;&gt;param2&lt;/span&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:8pt;&quot;&gt; : description du param 2&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:14pt; font-weight:600;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:8pt;&quot;&gt;Ceci est un test&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Ubuntu'; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:14pt; font-weight:600;&quot;&gt;Nom étape&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-weight:600;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-weight:600;&quot;&gt;Description générale&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-weight:600;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:8pt;&quot;&gt;Ceci est une description générale&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-weight:600;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-weight:600;&quot;&gt;Description détaillée&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:14pt; font-weight:600;&quot;&gt;  &lt;/span&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:8pt; font-style:italic;&quot;&gt;param1&lt;/span&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:8pt;&quot;&gt; : description du param 1&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:14pt; font-weight:600;&quot;&gt;  &lt;/span&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:8pt; font-style:italic;&quot;&gt;param2&lt;/span&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:8pt;&quot;&gt; : description du param 2&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:14pt; font-weight:600;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; font-size:8pt;&quot;&gt;Ceci est un test&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -1089,7 +1108,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="263"/>
         <source>Neighbours count</source>
-        <translation type="unfinished"/>
+        <translation>Nombre de voisins</translation>
     </message>
 </context>
 <context>
@@ -1205,7 +1224,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="354"/>
         <source>Redistributed patch size inside sliding window</source>
-        <translation type="unfinished"/>
+        <translation>Taille de patch redistribuée au sein de la fenêtre glissante</translation>
     </message>
 </context>
 <context>
@@ -1248,13 +1267,13 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../algs/qualif_algs.py" line="298"/>
-        <source>Values (separated by ';', all values by default)</source>
+        <source>Values (separated by &apos;;&apos;, all values by default)</source>
         <translation>Valeurs (séparées par ';' toutes les valeurs si le champ est vide)</translation>
     </message>
     <message>
         <location filename="../algs/qualif_algs.py" line="304"/>
         <source>Output fieldname</source>
-        <translation type="unfinished"/>
+        <translation>Nom du champ en sortie</translation>
     </message>
 </context>
 <context>
@@ -1287,7 +1306,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../ui/raster_data_dialog.py" line="178"/>
-        <source>Name '{}' contains invalid characters</source>
+        <source>Name &apos;{}&apos; contains invalid characters</source>
         <translation>Le nom '{}' contient des caractères invalides</translation>
     </message>
 </context>
@@ -1296,92 +1315,92 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="71"/>
         <source>Pixels</source>
-        <translation type="unfinished">Pixels</translation>
+        <translation>Pixels</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="72"/>
         <source>Georeferenced units</source>
-        <translation type="unfinished">Unités géoréférencées</translation>
+        <translation>Unités géoréférencées</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="74"/>
         <source>Input layer</source>
-        <translation type="unfinished">Couche d'entrée</translation>
+        <translation>Couche d'entrée</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="76"/>
         <source>Field to use for a burn-in value</source>
-        <translation type="unfinished">Champ utilisé pour la rastérisation</translation>
+        <translation>Champ utilisé pour la rastérisation</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="82"/>
         <source>A fixed value to burn</source>
-        <translation type="unfinished">Valeur fixe de rastérisation</translation>
+        <translation>Valeur fixe de rastérisation</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="87"/>
         <source>Output raster size units</source>
-        <translation type="unfinished"/>
+        <translation>Unités de taille du raster en sortie</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="90"/>
         <source>Width/Horizontal resolution</source>
-        <translation type="unfinished"/>
+        <translation>Largeur/Résolution horizontale</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="95"/>
         <source>Height/Vertical resolution</source>
-        <translation type="unfinished"/>
+        <translation>Hauteur/Résolution verticale</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="100"/>
         <source>Output extent</source>
-        <translation type="unfinished"/>
+        <translation>Emprise en sortie</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="102"/>
         <source>Assign a specified nodata value to output bands</source>
-        <translation type="unfinished"/>
+        <translation>Affecter une valeur NoData spécifique aux bandes en sortie</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="108"/>
         <source>Additional creation options</source>
-        <translation type="unfinished"/>
+        <translation>Options de création supplémentaires</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="118"/>
         <source>Output data type</source>
-        <translation type="unfinished"/>
+        <translation>Type de données en sortie</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="126"/>
         <source>All pixels touch</source>
-        <translation type="unfinished"/>
+        <translation>Tous les pixels touchés</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="132"/>
         <source>Pre-initialize the output image with value</source>
-        <translation type="unfinished"/>
+        <translation>Pré-initialiser l'image en sortie avec la valeur</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="139"/>
         <source>Invert rasterization</source>
-        <translation type="unfinished"/>
+        <translation>Inverser la rastérisation</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="145"/>
         <source>Rasterized</source>
-        <translation type="unfinished"/>
+        <translation>Rastérisé</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="152"/>
         <source>Rasterize (vector to raster)</source>
-        <translation type="unfinished"/>
+        <translation>Rastériser (vecteur vers raster)</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/OsRaster/Rasterize.py" line="155"/>
         <source>Vector conversion</source>
-        <translation type="unfinished"/>
+        <translation>Conversion vectorielle</translation>
     </message>
 </context>
 <context>
@@ -1389,22 +1408,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../algs/qualif_algs.py" line="470"/>
         <source>Reachable surface</source>
-        <translation type="unfinished"/>
+        <translation>Surface atteignable</translation>
     </message>
     <message>
         <location filename="../algs/qualif_algs.py" line="474"/>
         <source>Euffer value</source>
-        <translation type="unfinished"/>
+        <translation>Valeur de la zone tampon</translation>
     </message>
     <message>
         <location filename="../algs/qualif_algs.py" line="480"/>
         <source>Include NoData pixels in pixel count</source>
-        <translation type="unfinished"/>
+        <translation>Inclure les pixels NoData dans le décompte des pixels</translation>
     </message>
     <message>
         <location filename="../algs/qualif_algs.py" line="485"/>
         <source>Fieldname used to join layers (join by location otherwise)</source>
-        <translation type="unfinished"/>
+        <translation>Champ utilisé pour la jointure (si le champ est vide, la jointure est faite par localisation)</translation>
     </message>
 </context>
 <context>
@@ -1422,7 +1441,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../algs/qualif_algs.py" line="338"/>
         <source>Include NoData pixels in pixel count</source>
-        <translation type="unfinished"/>
+        <translation>Inclure les pixels NoData dans le décompte des pixels</translation>
     </message>
 </context>
 <context>
@@ -1472,7 +1491,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../ui/scenario_dialog.py" line="327"/>
-        <source>Name '{}' contains invalid characters</source>
+        <source>Name &apos;{}&apos; contains invalid characters</source>
         <translation>Le nom '{}' contient des caractères invalides</translation>
     </message>
     <message>
@@ -1482,13 +1501,13 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../ui/scenario_dialog.py" line="275"/>
-        <source>Changement d'occupation du sol</source>
-        <translation type="unfinished"/>
+        <source>Changement d&apos;occupation du sol</source>
+        <translation>Changement d'occupation du sol</translation>
     </message>
     <message>
         <location filename="../ui/scenario_dialog.py" line="275"/>
         <source>Pondération des coefficients de friction</source>
-        <translation type="unfinished"/>
+        <translation>Pondération des coefficients de friction</translation>
     </message>
 </context>
 <context>
@@ -1500,7 +1519,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../ui/scenario_dialog.py" line="488"/>
-        <source>Name '{}' contains invalid characters</source>
+        <source>Name &apos;{}&apos; contains invalid characters</source>
         <translation>Le nom '{}' contient des caractères invalides</translation>
     </message>
 </context>
@@ -1523,7 +1542,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../ui/scenario_dialog.py" line="461"/>
-        <source>Name '{}' contains invalid characters</source>
+        <source>Name &apos;{}&apos; contains invalid characters</source>
         <translation type="obsolete">Le nom '{}' contient des caractères invalides</translation>
     </message>
 </context>
@@ -1542,7 +1561,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../steps/scenario.py" line="266"/>
         <source>Description</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../steps/scenario.py" line="267"/>
@@ -1588,87 +1607,87 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="87"/>
         <source>Input layer</source>
-        <translation type="unfinished">Couche d'entrée</translation>
+        <translation>Couche d'entrée</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="91"/>
         <source>Window radius (pixels)</source>
-        <translation type="unfinished"/>
+        <translation>Rayon de la fenêtre (pixels)</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="99"/>
         <source>Classes order (from unfavorable to very favorable)</source>
-        <translation type="unfinished"/>
+        <translation>Ordre des classes (de défavorable à très favorable)</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="104"/>
         <source>Class</source>
-        <translation type="unfinished"/>
+        <translation>Classe</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="111"/>
         <source>Quantile (between 0 and 1)</source>
-        <translation type="unfinished"/>
+        <translation>Quantile (entre 0 et 1)</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="120"/>
         <source>Print debug messages</source>
-        <translation type="unfinished"/>
+        <translation>Afficher les messages de débogage</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="127"/>
         <source>Output layer</source>
-        <translation type="unfinished"/>
+        <translation>Couche de sortie</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="132"/>
         <source>Patch size exponent</source>
-        <translation type="unfinished"/>
+        <translation>Exposant de la taille de patch</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="140"/>
         <source>Distance mode</source>
-        <translation type="unfinished"/>
+        <translation>Mode de distance</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="140"/>
         <source>Minimum</source>
-        <translation type="unfinished"/>
+        <translation>Minimum</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="140"/>
         <source>Minimum + 1</source>
-        <translation type="unfinished"/>
+        <translation>Minimum + 1</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="140"/>
         <source>Median</source>
-        <translation type="unfinished"/>
+        <translation>Médiane</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="147"/>
         <source>Distance weighting mode</source>
-        <translation type="unfinished"/>
+        <translation>Mode de pondération par la distance</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="147"/>
         <source>Exponential</source>
-        <translation type="unfinished"/>
+        <translation>Exponentielle</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="147"/>
         <source>Linear</source>
-        <translation type="unfinished"/>
+        <translation>Linéaire</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="154"/>
         <source>Final function</source>
-        <translation type="unfinished"/>
+        <translation>Fonction finale</translation>
     </message>
     <message>
         <location filename="../algs/sliding_window/sliding_window_algs.py" line="161"/>
         <source>Rank classes by position in the classes order (comparable between rasters)</source>
-        <translation type="unfinished"/>
+        <translation>Classer les classes selon leur position dans l'ordre des classes (comparable entre rasters)</translation>
     </message>
 </context>
 <context>
@@ -1680,7 +1699,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../ui/species_dialog.py" line="245"/>
-        <source>Name '{}' contains invalid characters</source>
+        <source>Name &apos;{}&apos; contains invalid characters</source>
         <translation>Le nom '{}' contient des caractères invalides</translation>
     </message>
 </context>
@@ -1721,7 +1740,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../ui/vector_data_dialog.py" line="226"/>
-        <source>Name '{}' contains invalid characters</source>
+        <source>Name &apos;{}&apos; contains invalid characters</source>
         <translation>Le nom '{}' contient des caractères invalides</translation>
     </message>
 </context>
@@ -1730,17 +1749,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../ui/new_project.py" line="89"/>
         <source>Create new project</source>
-        <translation type="unfinished">Créer un nouveau projet</translation>
+        <translation>Créer un nouveau projet</translation>
     </message>
     <message>
         <location filename="../ui/new_project.py" line="101"/>
         <source>Workspace</source>
-        <translation type="unfinished">Dossier de travail</translation>
+        <translation>Dossier de travail</translation>
     </message>
     <message>
         <location filename="../ui/new_project.py" line="102"/>
         <source>Project name</source>
-        <translation type="unfinished"/>
+        <translation>Nom du projet</translation>
     </message>
 </context>
 <context>
@@ -1753,7 +1772,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../ui/landuse_dialog_ui.py" line="83"/>
         <source>...</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/landuse_dialog_ui.py" line="81"/>
@@ -1766,67 +1785,72 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="175"/>
         <source>True</source>
-        <translation type="unfinished"/>
+        <translation>Vrai</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="175"/>
         <source>False</source>
-        <translation type="unfinished"/>
+        <translation>Faux</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="221"/>
         <source>
 -&gt;NEW RASTER
 </source>
-        <translation type="unfinished"/>
+        <translation>
+-&gt;NOUVEAU RASTER
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="241"/>
         <source>
 -&gt;NEW VECTOR
 </source>
-        <translation type="unfinished"/>
+        <translation>
+-&gt;NOUVEAU VECTEUR
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="263"/>
         <source>ERROR - File</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR - Fichier</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="263"/>
         <source>This file is already loaded :
 %s</source>
-        <translation type="unfinished"/>
+        <translation>Ce fichier est déjà chargé :
+%s</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="681"/>
         <source>ERROR - Incorrect code value</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR - Valeur de code incorrecte</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="610"/>
-        <source>A code value can't be negative.</source>
-        <translation type="unfinished"/>
+        <source>A code value can&apos;t be negative.</source>
+        <translation>Une valeur de code ne peut pas être négative.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="616"/>
-        <source>A code value can't be greater than 65 535.</source>
-        <translation type="unfinished"/>
+        <source>A code value can&apos;t be greater than 65 535.</source>
+        <translation>Une valeur de code ne peut pas être supérieure à 65 535.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="631"/>
         <source>ERROR - Nodata value</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR - Valeur NoData</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="631"/>
-        <source>Fixed vector value can't be a nodata value.</source>
-        <translation type="unfinished"/>
+        <source>Fixed vector value can&apos;t be a nodata value.</source>
+        <translation>La valeur fixe du vecteur ne peut pas être une valeur NoData.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="681"/>
         <source>Encoding code have to be an integer.</source>
-        <translation type="unfinished"/>
+        <translation>Le code d'encodage doit être un entier.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="705"/>
@@ -1834,188 +1858,217 @@ p, li { white-space: pre-wrap; }
 
 -&gt;VECTOR : %s
 </source>
-        <translation type="unfinished"/>
+        <translation>
+
+-&gt;VECTEUR : %s
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="718"/>
         <source>
 -&gt;REPROJECTION VECTOR
 </source>
-        <translation type="unfinished"/>
+        <translation>
+-&gt;REPROJECTION DU VECTEUR
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="723"/>
         <source>
 -&gt;BUFFERIZATION
 </source>
-        <translation type="unfinished"/>
+        <translation>
+-&gt;CRÉATION DES ZONES TAMPONS
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="746"/>
         <source>
 -&gt;ADDING NEW ENCODING FROM STRING FIELD
 </source>
-        <translation type="unfinished"/>
+        <translation>
+-&gt;AJOUT D'UN NOUVEL ENCODAGE À PARTIR D'UN CHAMP TEXTE
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="770"/>
         <source>
 -&gt;COMMITTING CHANGES
 </source>
-        <translation type="unfinished"/>
+        <translation>
+-&gt;ENREGISTREMENT DES MODIFICATIONS
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="801"/>
         <source>
 -&gt;RASTERIZATION
 </source>
-        <translation type="unfinished"/>
+        <translation>
+-&gt;RASTÉRISATION
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="818"/>
         <source>
 -&gt;SUBTRACTING CODE RASTER
 </source>
-        <translation type="unfinished"/>
+        <translation>
+-&gt;SOUSTRACTION DU RASTER DE CODES
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="852"/>
         <source>
 -&gt;SEARCHING CODE TO REPLACE ON RASTER
 </source>
-        <translation type="unfinished"/>
+        <translation>
+-&gt;RECHERCHE DES CODES À REMPLACER SUR LE RASTER
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="880"/>
         <source>
 -&gt;REPLACING CODE RASTER : %s
 </source>
-        <translation type="unfinished"/>
+        <translation>
+-&gt;REMPLACEMENT DU RASTER DE CODES : %s
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="912"/>
         <source>Save parameters File</source>
-        <translation type="unfinished"/>
+        <translation>Enregistrer le fichier de paramètres</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="946"/>
         <source>Open parameters File</source>
-        <translation type="unfinished"/>
+        <translation>Ouvrir le fichier de paramètres</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1087"/>
         <source>
 -&gt;STARTING SPLITTING RASTER BY GROUP OF CODE
 </source>
-        <translation type="unfinished"/>
+        <translation>
+-&gt;DÉBUT DE LA DIVISION DU RASTER PAR GROUPE DE CODES
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1152"/>
         <source>ERROR - merge</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR - fusion</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1152"/>
-        <source>The merge tab isn't initialized.</source>
-        <translation type="unfinished"/>
+        <source>The merge tab isn&apos;t initialized.</source>
+        <translation>L'onglet de fusion n'est pas initialisé.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1221"/>
         <source>ERROR - output</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR - sortie</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1160"/>
-        <source>The output tab isn't initialized.</source>
-        <translation type="unfinished"/>
+        <source>The output tab isn&apos;t initialized.</source>
+        <translation>L'onglet de sortie n'est pas initialisé.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1169"/>
         <source>ERROR - resolution</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR - résolution</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1169"/>
         <source>Enter a correct resolution value.</source>
-        <translation type="unfinished"/>
+        <translation>Saisissez une valeur de résolution correcte.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1188"/>
         <source>ERROR - extent</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR - emprise</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1179"/>
         <source>Enter a correct extent values.</source>
-        <translation type="unfinished"/>
+        <translation>Saisissez des valeurs d'emprise correctes.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1188"/>
-        <source>The output can't have a size of 0 pixels.</source>
-        <translation type="unfinished"/>
+        <source>The output can&apos;t have a size of 0 pixels.</source>
+        <translation>La sortie ne peut pas avoir une taille de 0 pixel.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1197"/>
         <source>There is no CRS selected.</source>
-        <translation type="unfinished"/>
+        <translation>Aucun SCR n'est sélectionné.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1207"/>
         <source>The nodata value is incorrect.</source>
-        <translation type="unfinished"/>
+        <translation>La valeur NoData est incorrecte.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1214"/>
-        <source>The nodata value can't be negative.</source>
-        <translation type="unfinished"/>
+        <source>The nodata value can&apos;t be negative.</source>
+        <translation>La valeur NoData ne peut pas être négative.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1221"/>
-        <source>The nodata value can't be greater than 65 535.</source>
-        <translation type="unfinished"/>
+        <source>The nodata value can&apos;t be greater than 65 535.</source>
+        <translation>La valeur NoData ne peut pas être supérieure à 65 535.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1231"/>
         <source>-&gt;BEGINNING OF THE PROCESS
 
 </source>
-        <translation type="unfinished"/>
+        <translation>-&gt;DÉBUT DU TRAITEMENT
+
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1237"/>
         <source>
 -&gt;SEARCHING FOR REPROJECTION ON RASTER
 </source>
-        <translation type="unfinished"/>
+        <translation>
+-&gt;RECHERCHE DE REPROJECTION SUR LE RASTER
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1252"/>
         <source>
 -&gt;REPROJECTION RASTER
 </source>
-        <translation type="unfinished"/>
+        <translation>
+-&gt;REPROJECTION DU RASTER
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1292"/>
         <source>
 -&gt;MERGE
 </source>
-        <translation type="unfinished"/>
+        <translation>
+-&gt;FUSION
+</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1310"/>
         <source>Error: %s - %s.</source>
-        <translation type="unfinished"/>
+        <translation>Erreur : %s - %s.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1385"/>
         <source>Reset window ?</source>
-        <translation type="unfinished"/>
+        <translation>Réinitialiser la fenêtre ?</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1385"/>
         <source>Do you want to clear all the window ?</source>
-        <translation type="unfinished"/>
+        <translation>Voulez-vous effacer tout le contenu de la fenêtre ?</translation>
     </message>
 </context>
 <context>
@@ -2023,62 +2076,62 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="179"/>
         <source>ERROR : Raster encoding value</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR : Valeur d'encodage du raster</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="179"/>
-        <source>A code value set isn't valid.</source>
-        <translation type="unfinished"/>
+        <source>A code value set isn&apos;t valid.</source>
+        <translation>Une valeur de code définie n'est pas valide.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="157"/>
-        <source>A code value can't be negative.</source>
-        <translation type="unfinished"/>
+        <source>A code value can&apos;t be negative.</source>
+        <translation>Une valeur de code ne peut pas être négative.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="164"/>
-        <source>A code value can't be greater than 65 535.</source>
-        <translation type="unfinished"/>
+        <source>A code value can&apos;t be greater than 65 535.</source>
+        <translation>Une valeur de code ne peut pas être supérieure à 65 535.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="193"/>
         <source>ERROR : Raster encoding size</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR : Taille d'encodage du raster</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="193"/>
-        <source>A raster can't have 0 values.</source>
-        <translation type="unfinished"/>
+        <source>A raster can&apos;t have 0 values.</source>
+        <translation>Un raster ne peut pas avoir 0 valeur.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="220"/>
         <source>ERROR : Raster file value</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR : Valeur du fichier raster</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="220"/>
         <source>There is no file is set.</source>
-        <translation type="unfinished"/>
+        <translation>Aucun fichier n'est défini.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="273"/>
         <source>ERROR : Raster file</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR : Fichier raster</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="273"/>
-        <source>The file isn't valid.</source>
-        <translation type="unfinished"/>
+        <source>The file isn&apos;t valid.</source>
+        <translation>Le fichier n'est pas valide.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="321"/>
         <source>ERROR : Raster unique codes</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR : Codes uniques du raster</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="321"/>
         <source>This raster has been ignored because there is too much unique code values. (MAX=%d)</source>
-        <translation type="unfinished"/>
+        <translation>Ce raster a été ignoré car il contient trop de valeurs de code uniques. (MAX=%d)</translation>
     </message>
 </context>
 <context>
@@ -2086,97 +2139,97 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="136"/>
         <source>ERROR : Vector field value</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR : Valeur du champ vecteur</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="136"/>
-        <source>The field value set isn't valid.</source>
-        <translation type="unfinished"/>
+        <source>The field value set isn&apos;t valid.</source>
+        <translation>La valeur de champ définie n'est pas valide.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="177"/>
         <source>ERROR : Vector unique codes</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR : Codes uniques du vecteur</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="150"/>
-        <source>Encoding can't use float value if they can't represent an integer.</source>
-        <translation type="unfinished"/>
+        <source>Encoding can&apos;t use float value if they can&apos;t represent an integer.</source>
+        <translation>L'encodage ne peut pas utiliser de valeurs décimales si elles ne représentent pas un entier.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="161"/>
-        <source>A code value can't be negative.</source>
-        <translation type="unfinished"/>
+        <source>A code value can&apos;t be negative.</source>
+        <translation>Une valeur de code ne peut pas être négative.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="169"/>
         <source>ERROR : Vector encoding value</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR : Valeur d'encodage du vecteur</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="169"/>
-        <source>A code value can't be greater than 65 535.</source>
-        <translation type="unfinished"/>
+        <source>A code value can&apos;t be greater than 65 535.</source>
+        <translation>Une valeur de code ne peut pas être supérieure à 65 535.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="177"/>
         <source>There is too much unique code values. (MAX=%d)</source>
-        <translation type="unfinished"/>
+        <translation>Il y a trop de valeurs de code uniques. (MAX=%d)</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="209"/>
         <source>ERROR : Vector burn-in value</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR : Valeur de rastérisation du vecteur</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="193"/>
-        <source>The burn-in value set isn't valid.</source>
-        <translation type="unfinished"/>
+        <source>The burn-in value set isn&apos;t valid.</source>
+        <translation>La valeur de rastérisation définie n'est pas valide.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="201"/>
-        <source>The burn-in value can't be negative.</source>
-        <translation type="unfinished"/>
+        <source>The burn-in value can&apos;t be negative.</source>
+        <translation>La valeur de rastérisation ne peut pas être négative.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="209"/>
-        <source>The burn-in value can't be greater than 65 535.</source>
-        <translation type="unfinished"/>
+        <source>The burn-in value can&apos;t be greater than 65 535.</source>
+        <translation>La valeur de rastérisation ne peut pas être supérieure à 65 535.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="228"/>
         <source>ERROR : Vector buffer value</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR : Valeur de la zone tampon du vecteur</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="240"/>
         <source>ERROR : Vector encoding size</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR : Taille d'encodage du vecteur</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="240"/>
-        <source>A vector can't have 0 values.</source>
-        <translation type="unfinished"/>
+        <source>A vector can&apos;t have 0 values.</source>
+        <translation>Un vecteur ne peut pas avoir 0 valeur.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="270"/>
         <source>ERROR : Vector file value</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR : Valeur du fichier vecteur</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="270"/>
         <source>There is no file is set.</source>
-        <translation type="unfinished"/>
+        <translation>Aucun fichier n'est défini.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="347"/>
         <source>ERROR : Vector file</source>
-        <translation type="unfinished"/>
+        <translation>ERREUR : Fichier vecteur</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="347"/>
-        <source>The file isn't valid.</source>
-        <translation type="unfinished"/>
+        <source>The file isn&apos;t valid.</source>
+        <translation>Le fichier n'est pas valide.</translation>
     </message>
 </context>
 <context>
@@ -2184,227 +2237,227 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/processing/GraphabProvider.py" line="48"/>
         <source>Activate</source>
-        <translation type="unfinished"/>
+        <translation>Activer</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/GraphabProvider.py" line="50"/>
         <source>Graphab version</source>
-        <translation type="unfinished"/>
+        <translation>Version de Graphab</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/GraphabProvider.py" line="52"/>
         <source>Max memory for Java in Gb</source>
-        <translation type="unfinished"/>
+        <translation>Mémoire maximale pour Java (en Go)</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/GraphabProvider.py" line="54"/>
         <source>Processors/Cores used</source>
-        <translation type="unfinished"/>
+        <translation>Processeurs/Cœurs utilisés</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/GraphabProvider.py" line="56"/>
         <source>Java path executable</source>
-        <translation type="unfinished"/>
+        <translation>Chemin de l'exécutable Java</translation>
     </message>
     <message>
         <location filename="../miti_connect.py" line="96"/>
         <source>Meter</source>
-        <translation type="unfinished"/>
+        <translation>Mètre</translation>
     </message>
     <message>
         <location filename="../miti_connect.py" line="96"/>
         <source>Cost</source>
-        <translation type="unfinished"/>
+        <translation>Coût</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateProject.py" line="76"/>
         <source>Project name</source>
-        <translation type="unfinished"/>
+        <translation>Nom du projet</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateProject.py" line="86"/>
         <source>Landscape raster</source>
-        <translation type="unfinished"/>
+        <translation>Raster du paysage</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateProject.py" line="95"/>
         <source>Habitat patch codes (separated by commas ex: 1,4,3)</source>
-        <translation type="unfinished"/>
+        <translation>Codes des patchs d'habitat (séparés par des virgules, ex : 1,4,3)</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateProject.py" line="104"/>
         <source>Project destination folder</source>
-        <translation type="unfinished"/>
+        <translation>Dossier de destination du projet</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateProject.py" line="113"/>
         <source>Minimum size patches (hectare)</source>
-        <translation type="unfinished"/>
+        <translation>Taille minimale des patchs (hectares)</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateProject.py" line="125"/>
         <source>Nodata</source>
-        <translation type="unfinished"/>
+        <translation>NoData</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateProject.py" line="136"/>
         <source>Maximum size of patches in meter</source>
-        <translation type="unfinished"/>
+        <translation>Taille maximale des patchs (en mètres)</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateProject.py" line="148"/>
         <source>8 connexity for patch definition</source>
-        <translation type="unfinished"/>
+        <translation>Connexité 8 pour la définition des patchs</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateProject.py" line="238"/>
         <source>Create Project</source>
-        <translation type="unfinished"/>
+        <translation>Créer un projet</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateLinkset.py" line="73"/>
         <source>XML project file</source>
-        <translation type="unfinished"/>
+        <translation>Fichier projet XML</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateGraph.py" line="89"/>
         <source>Graph name</source>
-        <translation type="unfinished"/>
+        <translation>Nom du graphe</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CalculateGlobalMetric.py" line="93"/>
         <source>Global metric</source>
-        <translation type="unfinished">Métrique globale</translation>
+        <translation>Métrique globale</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateGraph.py" line="98"/>
         <source>Distance unit</source>
-        <translation type="unfinished"/>
+        <translation>Unité de distance</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CalculateLocalMetric.py" line="115"/>
         <source>Distance</source>
-        <translation type="unfinished"/>
+        <translation>Distance</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CalculateLocalMetric.py" line="127"/>
         <source>Probability</source>
-        <translation type="unfinished"/>
+        <translation>Probabilité</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CalculateGlobalMetric.py" line="138"/>
         <source>Global Metric value</source>
-        <translation type="unfinished"/>
+        <translation>Valeur de la métrique globale</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CalculateGlobalMetric.py" line="200"/>
         <source>Calculate Global Metric</source>
-        <translation type="unfinished"/>
+        <translation>Calculer la métrique globale</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CalculateLocalMetric.py" line="92"/>
         <source>Local metric</source>
-        <translation type="unfinished">Métrique locale</translation>
+        <translation>Métrique locale</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CalculateLocalMetric.py" line="218"/>
         <source>Calculate Local Metric</source>
-        <translation type="unfinished"/>
+        <translation>Calculer la métrique locale</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateLinkset.py" line="82"/>
         <source>Linkset name</source>
-        <translation type="unfinished"/>
+        <translation>Nom du jeu de liens</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateGraph.py" line="111"/>
         <source>Threshold distance for pruning (0 = no pruning)</source>
-        <translation type="unfinished"/>
+        <translation>Distance seuil pour l'élagage (0 = pas d'élagage)</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateGraph.py" line="181"/>
         <source>Create Graph</source>
-        <translation type="unfinished"/>
+        <translation>Créer un graphe</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateLinkset.py" line="92"/>
         <source>Distance type</source>
-        <translation type="unfinished"/>
+        <translation>Type de distance</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateLinkset.py" line="111"/>
         <source>Costs definition from landscape codes (ex: 1,2=1 3,4,5=10 6,7=100)</source>
-        <translation type="unfinished"/>
+        <translation>Définition des coûts à partir des codes du paysage (ex : 1,2=1 3,4,5=10 6,7=100)</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateLinkset.py" line="121"/>
         <source>External cost raster</source>
-        <translation type="unfinished"/>
+        <translation>Raster de coûts externe</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CreateLinkset.py" line="194"/>
         <source>Create Linkset</source>
-        <translation type="unfinished"/>
+        <translation>Créer un jeu de liens</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CalculateCorridor.py" line="98"/>
         <source>Maximum distance</source>
-        <translation type="unfinished"/>
+        <translation>Distance maximale</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/processing/CalculateCorridor.py" line="167"/>
         <source>Create corridors</source>
-        <translation type="unfinished"/>
+        <translation>Créer des corridors</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/GraphabPlugin.py" line="228"/>
         <source>Load a project</source>
-        <translation type="unfinished"/>
+        <translation>Charger un projet</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/GraphabPlugin.py" line="235"/>
         <source>Create landscape map</source>
-        <translation type="unfinished"/>
+        <translation>Créer une carte du paysage</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/GraphabPlugin.py" line="255"/>
         <source>Remove Linkset</source>
-        <translation type="unfinished"/>
+        <translation>Supprimer le jeu de liens</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/GraphabPlugin.py" line="267"/>
         <source>Remove Graph</source>
-        <translation type="unfinished"/>
+        <translation>Supprimer le graphe</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/GraphabPlugin.py" line="273"/>
         <source>Calculate Corridors</source>
-        <translation type="unfinished"/>
+        <translation>Calculer les corridors</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/GraphabPlugin.py" line="292"/>
         <source>Display metric</source>
-        <translation type="unfinished"/>
+        <translation>Afficher la métrique</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/GraphabPlugin.py" line="355"/>
         <source>Remove linkset</source>
-        <translation type="unfinished"/>
+        <translation>Supprimer le jeu de liens</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/GraphabPlugin.py" line="349"/>
         <source>Select the linkset to remove :</source>
-        <translation type="unfinished"/>
+        <translation>Sélectionnez le jeu de liens à supprimer :</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/GraphabPlugin.py" line="375"/>
         <source>Remove graph</source>
-        <translation type="unfinished"/>
+        <translation>Supprimer le graphe</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/GraphabPlugin.py" line="369"/>
         <source>Select the graph to remove :</source>
-        <translation type="unfinished"/>
+        <translation>Sélectionnez le graphe à supprimer :</translation>
     </message>
 </context>
 <context>
@@ -2465,7 +2518,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../ui/scenario_dialog_ui.py" line="266"/>
         <source>...</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/scenario_dialog_ui.py" line="259"/>
@@ -2505,7 +2558,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../ui/scenario_dialog_ui.py" line="263"/>
         <source>Description</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/scenario_dialog_ui.py" line="164"/>
@@ -2525,27 +2578,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../ui/scenario_dialog_ui.py" line="252"/>
         <source>Mode</source>
-        <translation type="unfinished"/>
+        <translation>Mode</translation>
     </message>
     <message>
         <location filename="../ui/scenario_dialog_ui.py" line="264"/>
         <source>Coefficients par espèce (valeurs raster)</source>
-        <translation type="unfinished"/>
+        <translation>Coefficients par espèce (valeurs raster)</translation>
     </message>
     <message>
         <location filename="../ui/scenario_dialog_ui.py" line="265"/>
         <source>Couche raster</source>
-        <translation type="unfinished"/>
+        <translation>Couche raster</translation>
     </message>
     <message>
         <location filename="../ui/scenario_dialog_ui.py" line="267"/>
         <source>Ajouter un intervalle</source>
-        <translation type="unfinished"/>
+        <translation>Ajouter un intervalle</translation>
     </message>
     <message>
         <location filename="../ui/scenario_dialog_ui.py" line="268"/>
-        <source>Supprimer l'intervalle</source>
-        <translation type="unfinished"/>
+        <source>Supprimer l&apos;intervalle</source>
+        <translation>Supprimer l'intervalle</translation>
     </message>
 </context>
 <context>
@@ -2558,7 +2611,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../ui/species_dialog_ui.py" line="265"/>
         <source>ha</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/species_dialog_ui.py" line="249"/>
@@ -2701,7 +2754,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../ui/vector_data_dialog_ui.py" line="221"/>
         <source>...</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/vector_data_dialog_ui.py" line="222"/>
@@ -2716,7 +2769,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../ui/vector_data_dialog_ui.py" line="224"/>
         <source>Expression</source>
-        <translation/>
+        <translation></translation>
     </message>
     <message>
         <location filename="../ui/vector_data_dialog_ui.py" line="227"/>

@@ -252,7 +252,7 @@
     <message>
         <location filename="../algs/patch_algs.py" line="384"/>
         <source>Land use values (separated by &apos;;&apos;)</source>
-        <translation>Land use values (separated by &apos;;&apos;)</translation>
+        <translation>Land use values (separated by ';')</translation>
     </message>
     <message>
         <location filename="../algs/patch_algs.py" line="388"/>
@@ -280,7 +280,7 @@
     <message>
         <location filename="../algs/qualif_algs.py" line="189"/>
         <source>Land use values (separated by &apos;;&apos;)</source>
-        <translation>Land use values (separated by &apos;;&apos;)</translation>
+        <translation>Land use values (separated by ';')</translation>
     </message>
     <message>
         <location filename="../algs/qualif_algs.py" line="193"/>
@@ -313,7 +313,7 @@
     <message>
         <location filename="../algs/qualif_algs.py" line="94"/>
         <source>Field values (separated by &apos;;&apos;)</source>
-        <translation>Field values (separated by &apos;;&apos;)</translation>
+        <translation>Field values (separated by ';')</translation>
     </message>
     <message>
         <location filename="../algs/qualif_algs.py" line="99"/>
@@ -422,12 +422,12 @@
 <context>
     <name>LaunchConnector</name>
     <message>
-        <location filename="../steps/launches.py" line="1116"/>
+        <location filename="../steps/launches.py" line="1125"/>
         <source>Command </source>
         <translation>Command </translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="1118"/>
+        <location filename="../steps/launches.py" line="1127"/>
         <source> does not exist, please install Java first</source>
         <translation> does not exist, please install Java first</translation>
     </message>
@@ -435,32 +435,32 @@
 <context>
     <name>LaunchModel</name>
     <message>
-        <location filename="../steps/launches.py" line="598"/>
+        <location filename="../steps/launches.py" line="607"/>
         <source>No friction value assigned to classes </source>
         <translation>No friction value assigned to classes </translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="944"/>
+        <location filename="../steps/launches.py" line="953"/>
         <source>Scenario</source>
         <translation>Scenario</translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="945"/>
+        <location filename="../steps/launches.py" line="954"/>
         <source>Specie</source>
         <translation>Specie</translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="946"/>
+        <location filename="../steps/launches.py" line="955"/>
         <source>Extent</source>
         <translation>Extent</translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="947"/>
+        <location filename="../steps/launches.py" line="956"/>
         <source>Dispersal capacity</source>
         <translation>Dispersal capacity</translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="407"/>
+        <location filename="../steps/launches.py" line="408"/>
         <source>Could not find layer for linkset </source>
         <translation>Could not find layer for linkset </translation>
     </message>
@@ -475,24 +475,29 @@
         <translation type="obsolete">, please ensure graph has been created for item </translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="816"/>
+        <location filename="../steps/launches.py" line="825"/>
         <source>Could not find graph </source>
         <translation>Could not find graph </translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="818"/>
+        <location filename="../steps/launches.py" line="827"/>
         <source>, please ensure step 5 has been launched before</source>
         <translation>, please ensure step 5 has been launched before</translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="409"/>
+        <location filename="../steps/launches.py" line="410"/>
         <source>, please ensure graphab project and linkset have been created for item </source>
         <translation>, please ensure graphab project and linkset have been created for item </translation>
     </message>
     <message>
-        <location filename="../steps/launches.py" line="811"/>
+        <location filename="../steps/launches.py" line="820"/>
         <source>Could not find Graphab project for graph {}</source>
         <translation>Could not find Graphab project for graph {}</translation>
+    </message>
+    <message>
+        <location filename="../steps/launches.py" line="506"/>
+        <source>No Graphab project found for linkset</source>
+        <translation>No Graphab project found for linkset</translation>
     </message>
 </context>
 <context>
@@ -1263,7 +1268,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../algs/qualif_algs.py" line="298"/>
         <source>Values (separated by &apos;;&apos;, all values by default)</source>
-        <translation>Values (separated by &apos;;&apos;, all values by default)</translation>
+        <translation>Values (separated by ';', all values by default)</translation>
     </message>
     <message>
         <location filename="../algs/qualif_algs.py" line="304"/>
@@ -1497,7 +1502,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../ui/scenario_dialog.py" line="275"/>
         <source>Changement d&apos;occupation du sol</source>
-        <translation>Changement d&apos;occupation du sol</translation>
+        <translation>Changement d'occupation du sol</translation>
     </message>
     <message>
         <location filename="../ui/scenario_dialog.py" line="275"/>
@@ -1825,12 +1830,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="610"/>
         <source>A code value can&apos;t be negative.</source>
-        <translation>A code value can&apos;t be negative.</translation>
+        <translation>A code value can't be negative.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="616"/>
         <source>A code value can&apos;t be greater than 65 535.</source>
-        <translation>A code value can&apos;t be greater than 65 535.</translation>
+        <translation>A code value can't be greater than 65 535.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="631"/>
@@ -1840,7 +1845,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="631"/>
         <source>Fixed vector value can&apos;t be a nodata value.</source>
-        <translation>Fixed vector value can&apos;t be a nodata value.</translation>
+        <translation>Fixed vector value can't be a nodata value.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="681"/>
@@ -1957,7 +1962,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1152"/>
         <source>The merge tab isn&apos;t initialized.</source>
-        <translation>The merge tab isn&apos;t initialized.</translation>
+        <translation>The merge tab isn't initialized.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1221"/>
@@ -1967,7 +1972,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1160"/>
         <source>The output tab isn&apos;t initialized.</source>
-        <translation>The output tab isn&apos;t initialized.</translation>
+        <translation>The output tab isn't initialized.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1169"/>
@@ -1992,7 +1997,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1188"/>
         <source>The output can&apos;t have a size of 0 pixels.</source>
-        <translation>The output can&apos;t have a size of 0 pixels.</translation>
+        <translation>The output can't have a size of 0 pixels.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1197"/>
@@ -2007,12 +2012,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1214"/>
         <source>The nodata value can&apos;t be negative.</source>
-        <translation>The nodata value can&apos;t be negative.</translation>
+        <translation>The nodata value can't be negative.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1221"/>
         <source>The nodata value can&apos;t be greater than 65 535.</source>
-        <translation>The nodata value can&apos;t be greater than 65 535.</translation>
+        <translation>The nodata value can't be greater than 65 535.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/OsRaster.py" line="1231"/>
@@ -2076,17 +2081,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="179"/>
         <source>A code value set isn&apos;t valid.</source>
-        <translation>A code value set isn&apos;t valid.</translation>
+        <translation>A code value set isn't valid.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="157"/>
         <source>A code value can&apos;t be negative.</source>
-        <translation>A code value can&apos;t be negative.</translation>
+        <translation>A code value can't be negative.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="164"/>
         <source>A code value can&apos;t be greater than 65 535.</source>
-        <translation>A code value can&apos;t be greater than 65 535.</translation>
+        <translation>A code value can't be greater than 65 535.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="193"/>
@@ -2096,7 +2101,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="193"/>
         <source>A raster can&apos;t have 0 values.</source>
-        <translation>A raster can&apos;t have 0 values.</translation>
+        <translation>A raster can't have 0 values.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="220"/>
@@ -2116,7 +2121,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="273"/>
         <source>The file isn&apos;t valid.</source>
-        <translation>The file isn&apos;t valid.</translation>
+        <translation>The file isn't valid.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/raster_dialog.py" line="321"/>
@@ -2139,7 +2144,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="136"/>
         <source>The field value set isn&apos;t valid.</source>
-        <translation>The field value set isn&apos;t valid.</translation>
+        <translation>The field value set isn't valid.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="177"/>
@@ -2149,12 +2154,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="150"/>
         <source>Encoding can&apos;t use float value if they can&apos;t represent an integer.</source>
-        <translation>Encoding can&apos;t use float value if they can&apos;t represent an integer.</translation>
+        <translation>Encoding can't use float value if they can't represent an integer.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="161"/>
         <source>A code value can&apos;t be negative.</source>
-        <translation>A code value can&apos;t be negative.</translation>
+        <translation>A code value can't be negative.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="169"/>
@@ -2164,7 +2169,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="169"/>
         <source>A code value can&apos;t be greater than 65 535.</source>
-        <translation>A code value can&apos;t be greater than 65 535.</translation>
+        <translation>A code value can't be greater than 65 535.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="177"/>
@@ -2179,17 +2184,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="193"/>
         <source>The burn-in value set isn&apos;t valid.</source>
-        <translation>The burn-in value set isn&apos;t valid.</translation>
+        <translation>The burn-in value set isn't valid.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="201"/>
         <source>The burn-in value can&apos;t be negative.</source>
-        <translation>The burn-in value can&apos;t be negative.</translation>
+        <translation>The burn-in value can't be negative.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="209"/>
         <source>The burn-in value can&apos;t be greater than 65 535.</source>
-        <translation>The burn-in value can&apos;t be greater than 65 535.</translation>
+        <translation>The burn-in value can't be greater than 65 535.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="228"/>
@@ -2204,7 +2209,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="240"/>
         <source>A vector can&apos;t have 0 values.</source>
-        <translation>A vector can&apos;t have 0 values.</translation>
+        <translation>A vector can't have 0 values.</translation>
     </message>
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="270"/>
@@ -2224,7 +2229,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../graphab4qgis/OsRaster/vector_dialog.py" line="347"/>
         <source>The file isn&apos;t valid.</source>
-        <translation>The file isn&apos;t valid.</translation>
+        <translation>The file isn't valid.</translation>
     </message>
 </context>
 <context>
@@ -2593,7 +2598,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../ui/scenario_dialog_ui.py" line="268"/>
         <source>Supprimer l&apos;intervalle</source>
-        <translation>Supprimer l&apos;intervalle</translation>
+        <translation>Supprimer l'intervalle</translation>
     </message>
 </context>
 <context>

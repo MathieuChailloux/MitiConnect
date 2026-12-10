@@ -113,7 +113,7 @@ class Ui_scenarioDialog(object):
         self.scField.setObjectName("scField")
         self.gridLayout.addWidget(self.scField, 1, 0, 1, 1)
         self.scBurnVal = QtWidgets.QSpinBox(self.valueReclassBox)
-        self.scBurnVal.setMaximum(255)
+        self.scBurnVal.setMaximum(99999999)
         self.scBurnVal.setObjectName("scBurnVal")
         self.gridLayout.addWidget(self.scBurnVal, 1, 1, 1, 1)
         self.landuseModeBoxLayout.addWidget(self.valueReclassBox, 4, 0, 1, 1)

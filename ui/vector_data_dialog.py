@@ -30,7 +30,7 @@ from qgis.core import QgsFieldProxyModel
 # from qgis.core import QgsMapLayerProxyModel
 
 from ..qgis_lib_mc import utils, qgsUtils, abstract_model, feedbacks, qgsTreatments
-from ..qgis_lib_mc.qt_compatibiliy import (
+from ..qgis_lib_mc.qt_compatibility import (
     MSG_NO
 )
 # This loads your .ui file so that PyQt can populate your plugin with the elements from Qt Designer

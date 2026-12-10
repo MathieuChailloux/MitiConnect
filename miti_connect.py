@@ -108,16 +108,6 @@ class GraphabPluginOverride(GraphabPlugin):
         self.OsRaster = OsRaster(self)
 
         self.actions = []
-        # self.graphabProvider = GraphabProvider(self)
-        # QgsApplication.processingRegistry().addProvider(self.graphabProvider)
-
-        # def loadProject(self, filename):
-            # print("loadPRoj 1 " + str(filename))
-            # d = {filename : None}
-            # print("loadPRoj dict " + str(d))
-            # normFname = utils.normPath(filename)
-            # print("loadPRoj 2 " + str(normFname))
-            # super().loadProject(normFname)
 
     def getProject(self, projectName):
         print("projectName = " + str(projectName))

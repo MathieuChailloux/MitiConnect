@@ -230,11 +230,12 @@ class VectorDataDialog(QtWidgets.QDialog, FORM_CLASS):
             dict[VectorDlgItem.NAME] = name
             layer = self.vectorLayerCombo.currentLayer()
             if not layer:
-                feedbacks.paramError("No layer selected",parent=self)
+                feedbacks.paramError(self.tr("No layer selected"))
                 continue
             layer_path = qgsUtils.pathOfLayer(layer)
             if not layer_path:
-                feedbacks.paramError("Could not load layer " + str(layer_path))
+                feedbacks.paramError(self.tr("Could not load layer ")
+                    + str(layer_path))
                 continue
             dict[VectorDlgItem.INPUT] = layer_path
             # Expression
@@ -246,11 +247,22 @@ class VectorDataDialog(QtWidgets.QDialog, FORM_CLASS):
             dict[VectorDlgItem.BURN_MODE] = burn_field_mode
             fieldname = self.vectorFieldCombo.currentField()
             dict[VectorDlgItem.BURN_FIELD] = fieldname
-            dict[VectorDlgItem.KEEP_VAL] = self.keepValues.isChecked()
+            keepVal = self.keepValues.isChecked()
+            dict[VectorDlgItem.KEEP_VAL] = keepVal
             if burn_field_mode:
                 # Field mode
                 if not fieldname:
-                    feedbacks.paramError("No field selected")
+                    feedbacks.paramError(self.tr("No field selected"))
+                    continue
+                # Check field type
+                fieldIdx = layer.fields().indexFromName(fieldname)
+                if fieldIdx == -1:
+                    feedbacks.paramError(self.tr("Could not find field"))
+                    continue
+                field = layer.fields().field(fieldIdx)
+                if keepVal and not field.isNumeric():
+                    feedbacks.paramError(self.tr(
+                        "Field is not numeric, impossible to keep values"))
                     continue
                 # Check values count
                 values = qgsTreatments.getVectorUniqueVals(layer,fieldname,feedback=self.feedback)

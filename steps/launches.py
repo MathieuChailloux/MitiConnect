@@ -322,9 +322,9 @@ class LaunchModel(DictModel):
             # bufferVal = float(spItem.getExtentVal
             bufferMulVal, maxDisp = float(spItem.getExtentVal()), int(spItem.getMaxDisp())
             if bufferMulVal == 0:
-                self.feedback.user_error("Empty buffer for specie " + str(spName))
+                self.feedback.user_error(self.tr("Empty buffer for specie ") + str(spName))
             if maxDisp == 0:
-                self.feedback.user_error("Empty dispersal distance for specie " + str(spName))
+                self.feedback.user_error(self.tr("Empty dispersal distance for specie ") + str(spName))
             bufferVal = bufferMulVal * maxDisp
             qgsTreatments.applyBufferFromExpr(extPath,
                 bufferVal,out_path,feedback=mf)
@@ -762,7 +762,8 @@ class LaunchModel(DictModel):
         feedback.pushDebugInfo("nodata = " + str(nodata))
         # Launches
         mf = feedbacks.ProgressMultiStepFeedback(2,feedback)
-        flag, coeff = self.pluginModel.paramsModel.linksetMaxFlag, self.pluginModel.paramsModel.linksetMaxCoeff
+        flag = self.pluginModel.paramsModel.linksetMaxFlag
+        coeff = self.pluginModel.paramsModel.linksetMaxCoeff
         maxcost = None
         if flag:
             maxDispCost = spItem.getMaxDisp()
@@ -1001,7 +1002,7 @@ class LaunchConnector(TableToDialogConnector):
         scNames = self.dlg.scenariosSelection.checkedItems()
         self.feedback.pushDebugInfo("scNames = " + str(scNames))
         if not scNames:
-            self.feedback.user_error("No scenario selected")
+            self.feedback.user_error(self.tr("No scenario selected"))
         items = [self.model.pluginModel.scenarioModel.getItemFromName(s) for s in scNames]
         self.feedback.pushDebugInfo("scNames 2 = " + str(len(items)))
         self.feedback.pushDebugInfo("scNames 3 = " + str(items))
@@ -1017,7 +1018,7 @@ class LaunchConnector(TableToDialogConnector):
         speciesNames = self.dlg.speciesSelection.checkedItems()
         self.feedback.pushDebugInfo("spNames = " + str(speciesNames))
         if not speciesNames:
-            self.feedback.user_error("No specie selected")
+            self.feedback.user_error(self.tr("No specie selected"))
         items = [self.model.pluginModel.speciesModel.getItemFromName(s) for s in speciesNames]
         return items
 
@@ -1136,7 +1137,9 @@ class LaunchConnector(TableToDialogConnector):
             self.model.applyItemFriction(item,feedback=feedback)
         if loadResults:
             # Load layer in QGIS
-            loaded_layer = qgsUtils.loadRasterLayer(out_path,loadProject=loadResults,groupName="Friction")
+            loaded_layer = qgsUtils.loadRasterLayer(
+                out_path,loadProject=loadResults,
+                groupName="Friction")
             styles.setRendererPalettedGnYlRd(loaded_layer)
         return out_path
     def frictionRun(self):

@@ -330,7 +330,11 @@ class MitiConnectDialog(abstract_model.MainDialog,
             str1 = "java.lang."
             str2 = "Exception:"
             str3 = "at org"
-            if str1 in excMsg:
+            if "NoSuchElementException" in excMsg:
+                self.feedback.pushWarning("excMsg = {}".format(excMsg))
+                excMsg = self.tr("No habitat found, check parameters.")
+                prefix = self.tr("Graphab error")
+            elif str1 in excMsg:
                 msg2 = excMsg.split(str1)[-1]
                 self.feedback.pushDebugInfo("msg21 = {}".format(msg2))
                 excMsg = msg2

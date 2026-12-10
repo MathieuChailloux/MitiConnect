@@ -404,7 +404,7 @@ class ScenarioDialog(QtWidgets.QDialog, SC_DIALOG):
                     msg = "Scenario contains {} unique values to reclass, is it ok ?".format(nb_values)
                     reply = feedbacks.launchQuestionDialog(self,title,msg)
                     self.feedback.pushDebugInfo("reply {}".format(reply))
-                    if reply == QtWidgets.QMessageBox.No:
+                    if reply == qt_compatibility.MSG_NO:
                         continue
             self.values = dlgItem.values
             # dlgItem.values = self.values

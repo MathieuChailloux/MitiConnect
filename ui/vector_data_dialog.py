@@ -30,8 +30,9 @@ from qgis.core import QgsFieldProxyModel
 # from qgis.core import QgsMapLayerProxyModel
 
 from ..qgis_lib_mc import utils, qgsUtils, abstract_model, feedbacks, qgsTreatments
-from ..ui.raster_data_dialog import ReclassItem, ReclassModel
-
+from ..qgis_lib_mc.qt_compatibiliy import (
+    MSG_NO
+)
 # This loads your .ui file so that PyQt can populate your plugin with the elements from Qt Designer
 FORM_CLASS, _ = uic.loadUiType(os.path.join(
     os.path.dirname(__file__), 'vector_data_dialog.ui'))
@@ -259,7 +260,7 @@ class VectorDataDialog(QtWidgets.QDialog, FORM_CLASS):
                     msg = "Field {} contains {} unique values, is it ok ?".format(fieldname,nb_values)
                     reply = feedbacks.launchQuestionDialog(self,title,msg)
                     self.feedback.pushDebugInfo("reply {}".format(reply))
-                    if reply == QtWidgets.QMessageBox.No:
+                    if reply == MSG_NO:
                         continue
                 dict[VectorDlgItem.BURN_VAL] = ""
             else:

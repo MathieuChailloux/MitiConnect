@@ -502,10 +502,6 @@ class LaunchModel(DictModel):
                     self.feedback.pushDebugInfo("Removing linksets {}".format(linksetName))
                     linksetLayers = QgsProject.instance().mapLayersByName(linksetName)
                     QgsProject.instance().removeMapLayers([l.id() for l in linksetLayers])
-            else:
-                self.feedback.pushWarning(self.tr(
-                    "No Graphab project found for linkset".format(
-                        linksetName)))
         if step <=3:
             #project = self.getItemGraphabProjectFile(item)
             #if os.path.isfile(project):

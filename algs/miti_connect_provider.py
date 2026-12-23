@@ -47,8 +47,6 @@ from .sliding_window.sliding_window_algs import (
     ConnectivityIndexHabPatch
 )
 from .patch_algs import (
-    DistanceToBorderVector,
-    DistanceToBorderRaster,
     LabelPatches,
     PatchSizeRaster,
     ExtractPatchesR)
@@ -78,14 +76,12 @@ class MitiConnectProvider(GraphabProvider):
         # Qualif algs
         self.alglist += [
             # Patch algs
-            DistanceToBorderRaster(),
             LabelPatches(),
             PatchSizeRaster(),
             PatchAreaWindow(),
             PatchSizeWindowRedistrib(),
             ConnectivityIndex(),
             QuantileDistance(),
-            NeighboursCount(),
             ExtractPatchesR(),
             ExtractPatchesRV(),
             ExtractPatchesV(),

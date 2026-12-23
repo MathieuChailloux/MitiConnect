@@ -59,7 +59,7 @@ class QualifAlgorithm(qgsUtils.BaseProcessingAlgorithm):
         return self.tr("Patch qualification (vector)")
     def groupId(self):
         return "qualif"
-        
+
 class ExtractPatchesV(QualifAlgorithm):
 
     ALG_NAME = 'extractPatchesV'
@@ -68,16 +68,16 @@ class ExtractPatchesV(QualifAlgorithm):
     VALUES = 'VALUES'
     SURFACE = 'SURFACE'
     DILAT = 'DILAT'
-        
+
     def displayName(self):
         return self.tr('Extract patches (Vector to Vector)')
-        
+
     def shortHelpString(self):
         s = "Extract patches from land use vector layer according to"
         s += " specified land use types and minimum surface."
         s += "\nLand use values are integer separated by semicolons (';')."
         return self.tr(s)
-        
+
     def initAlgorithm(self, config=None):
         self.addParameter(
             QgsProcessingParameterFeatureSource(
@@ -112,7 +112,7 @@ class ExtractPatchesV(QualifAlgorithm):
             QgsProcessingParameterVectorDestination(
                 self.OUTPUT,
                 self.tr("Output layer")))
-                
+
     def processAlgorithm(self,parameters,context,feedback):
         # Parse params
         input_source = self.parameterAsSource(parameters,self.INPUT,context)
@@ -164,23 +164,23 @@ class ExtractPatchesV(QualifAlgorithm):
         mf.setCurrentStep(6)
         return { 'OUTPUT' : output }
     
-        
+
 class ExtractPatchesRV(QualifAlgorithm):
 
     ALG_NAME = 'extractPatchesRV'
 
     VALUES = 'VALUES'
     SURFACE = 'SURFACE'
-        
+
     def displayName(self):
         return self.tr('Extract patches (Raster to Vector)')
-        
+
     def shortHelpString(self):
         s = "Extract patches from land use raster layer according to"
         s += " specified land use types and minimum surface."
         s += "\nLand use values are integer separated by semicolons (';')."
         return self.tr(s)
-        
+
     def initAlgorithm(self, config=None):
         self.addParameter(
             QgsProcessingParameterRasterLayer(
@@ -200,7 +200,7 @@ class ExtractPatchesRV(QualifAlgorithm):
             QgsProcessingParameterVectorDestination(
                 self.OUTPUT,
                 self.tr("Output layer")))
-                
+
     def processAlgorithm(self,parameters,context,feedback):
         # Parse params
         surface = self.parameterAsDouble(parameters,self.SURFACE,context)
@@ -239,7 +239,7 @@ class QualifAlgClassif(QualifAlgorithm):
             raise QgsProcessingException("No layer found for " + str(self.output))
         styles.setRdYlGnGraduatedStyle(out_layer,self.fieldname)
         return {self.OUTPUT: self.output }
-        
+
 class QualifAlg1Layer(QualifAlgClassif):
     INPUT = 'INPUT'
     OUTPUT = 'OUTPUT'
@@ -253,7 +253,7 @@ class QualifAlg1Layer(QualifAlgClassif):
             QgsProcessingParameterVectorDestination(
                 self.OUTPUT,
                 self.tr("Output layer")))
-                
+
     def processAlgorithm(self,parameters,context,feedback):
         # Parameters
         input = self.parameterAsVectorLayer(parameters,self.INPUT,context)
@@ -261,7 +261,7 @@ class QualifAlg1Layer(QualifAlgClassif):
             raise QgsProcessingException(self.invalidSourceError(parameters, self.LAYER_A))
         output = self.parameterAsOutputLayer(parameters,self.OUTPUT,context)
         # Processing
-        
+
 
 class QualifAlg2Layers(QualifAlgClassif):
     LAYER_A = 'LAYER_A'
@@ -306,7 +306,7 @@ class QualifAlg2Layers(QualifAlgClassif):
                 self.OUT_FIELDNAME,
                 optional=True,
                 description=self.tr('Output fieldname')))
-        
+
 
 class QualifAlgVV(QualifAlg2Layers):
     def initAlgorithm(self, config=None):
@@ -320,7 +320,7 @@ class QualifAlgVR(QualifAlg2Layers):
         self.initValues()
         self.initOutLayerV()
         self.initOutFieldname()
-                  
+  
 # Relative surface with patch vector and landuse raster
 class RelativeSurfaceVR(QualifAlgVR):
 
@@ -332,7 +332,7 @@ class RelativeSurfaceVR(QualifAlgVR):
         return self.tr("Relative surface")
     def shortHelpString(self):
         return self.tr("Relative surface (percentage of B surface in each patch of layer A)")
-        
+
     def initAlgorithm(self, config=None):
         super().initAlgorithm()
         self.addParameter(
@@ -340,7 +340,7 @@ class RelativeSurfaceVR(QualifAlgVR):
             self.NODATA_FLAG,
             description = self.tr('Include NoData pixels in pixel count'),
             defaultValue=False))
-        
+
     def processAlgorithm(self,parameters,context,feedback):
         # Parameters
         layerA = self.parameterAsVectorLayer(parameters,self.LAYER_A,context)
@@ -403,7 +403,7 @@ class RelativeSurfaceVR(QualifAlgVR):
         mf.setCurrentStep(4)
         # Apply classif
         return { self.OUTPUT : self.output }
-        
+
     def processAlgorithmOld(self,parameters,context,feedback):
         # Parameters
         layerA = self.parameterAsVectorLayer(parameters,self.LAYER_A,context)
@@ -446,15 +446,15 @@ class RelativeSurfaceVR(QualifAlgVR):
             precision=4,feedback=feedback)
         # Apply classif
         return { self.OUTPUT : self.output }
-        
+
     def postProcessAlgorithm(self,context,feedback):
         out_layer = QgsProcessingUtils.mapLayerFromString(self.output,context)
         if not out_layer:
             raise QgsProcessingException("No layer found for " + str(self.output))
         styles.setRdYlGnGraduatedStyle(out_layer,self.fieldname)
         return {self.OUTPUT: self.output }
-          
-          
+  
+  
 # Relative surface with patch vector and landuse raster
 class ReachableSurface(QualifAlgVR):
 
@@ -468,7 +468,7 @@ class ReachableSurface(QualifAlgVR):
         return self.tr("Reachable surface")
     def shortHelpString(self):
         return self.tr("Reachable surface")
-        
+
     def initAlgorithm(self, config=None):
         super().initAlgorithm()
         self.addParameter(
@@ -488,7 +488,7 @@ class ReachableSurface(QualifAlgVR):
                 description=self.tr('Fieldname used to join layers (join by location otherwise)'),
                 parentLayerParameterName=self.LAYER_A,
                 optional=True))
-        
+
     def processAlgorithm(self,parameters,context,feedback):
         # Parameters
         layerA = self.parameterAsVectorLayer(parameters,self.LAYER_A,context)
@@ -576,7 +576,7 @@ class ReachableSurface(QualifAlgVR):
                 method=1,predicates=[5],fields=fields,feedback=mf)
         mf.setCurrentStep(8)
         return { self.OUTPUT : self.output }
-        
+
     def postProcessAlgorithm(self,context,feedback):
         out_layer = QgsProcessingUtils.mapLayerFromString(self.output,context)
         if not out_layer:
@@ -591,7 +591,7 @@ class CompactnessAlg(QualifAlg1Layer):
         return self.tr("Compactness")
     def shortHelpString(self):
         return self.tr("Computes compactness index (area / perimeter) for each feature of input layer")
-                
+
     def processAlgorithm(self,parameters,context,feedback):
         # Parameters
         input = self.parameterAsVectorLayer(parameters,self.INPUT,context)
@@ -607,7 +607,7 @@ class CompactnessAlg(QualifAlg1Layer):
         qgsTreatments.fieldCalculator(input,self.fieldname,expr,self.output,
             context=context,feedback=feedback)
         return { self.OUTPUT : self.output }
-    
+
 
 class DistanceAlg(QualifAlgVR):
 
@@ -617,7 +617,7 @@ class DistanceAlg(QualifAlgVR):
         return self.tr("Distance to layer")
     def shortHelpString(self):
         return self.tr("Computes minimal distance to layer B pixel for each feature of layer A")
-        
+
     def processAlgorithm(self,parameters,context,feedback):
         # Parameters
         layerA = self.parameterAsVectorLayer(parameters,self.LAYER_A,context)
@@ -659,7 +659,7 @@ class DistanceAlg(QualifAlgVR):
             prefix=prefix,stats=[5],feedback=mf) 
         mf.setCurrentStep(3)
         return { self.OUTPUT : self.output }
-        
+
     def postProcessAlgorithm(self,context,feedback):
         out_layer = QgsProcessingUtils.mapLayerFromString(self.output,context)
         if not out_layer:
@@ -680,7 +680,7 @@ class ShannonDiversityIndex(QualifAlgClassif):
         return self.tr("Shannon index")
     def shortHelpString(self):
         return self.tr("Creates field with classification value from active symbology")
-        
+
     def initAlgorithm(self, config=None):
         self.addParameter(
             QgsProcessingParameterFeatureSource(
@@ -694,7 +694,7 @@ class ShannonDiversityIndex(QualifAlgClassif):
             QgsProcessingParameterVectorDestination(
                 self.OUTPUT,
                 self.tr("Output layer")))
-                
+
     def processAlgorithm(self,parameters,context,feedback):
         # Parameters
         patches = self.parameterAsVectorLayer(parameters,self.PATCHES,context)
@@ -730,7 +730,7 @@ class PatchAreaV(QualifAlgClassif):
         return self.tr("Patch area")
     def shortHelpString(self):
         return self.tr("Computes patch area")
-        
+
     def initAlgorithm(self, config=None):
         self.addParameter(
             QgsProcessingParameterFeatureSource(
@@ -752,7 +752,7 @@ class PatchAreaV(QualifAlgClassif):
         expr = "$area"
         qgsTreatments.fieldCalculator(patches,self.fieldname,expr,self.output,feedback=feedback)
         return { self.OUTPUT: self.output }
-        
+
   
 class ClassifySymbology(QualifAlgClassif):
 
@@ -765,7 +765,7 @@ class ClassifySymbology(QualifAlgClassif):
         return self.tr("Classify from symbology")
     def shortHelpString(self):
         return self.tr("Creates field with classification value from active symbology")
-        
+
     def initAlgorithm(self, config=None):
         self.addParameter(
             QgsProcessingParameterFeatureSource(
@@ -804,7 +804,7 @@ class ClassifySymbology(QualifAlgClassif):
             return copy_fields
         else:
             raise QgsProcessingException(self.tr("Input layer renderer is not graduated"))
-        
+
     
     def processAlgorithm(self,parameters,context,feedback):
         # Parameters
@@ -818,11 +818,11 @@ class ClassifySymbology(QualifAlgClassif):
         self.classifyFromSymbology(layer,out_prefix,self.output,feedback)
         return { self.OUTPUT: self.output }
 
-        
+
 class AgregateCriterias(ClassifySymbology):
 
     ALG_NAME = 'agregateQualif'
-    
+
     INPUTS = 'INPUTS'
     JOIN_FIELDNAME = 'JOIN_FIELDNAME'
     AGR_FIELDNAME = 'AGR_FIELDNAME'
@@ -838,7 +838,7 @@ class AgregateCriterias(ClassifySymbology):
         str = self.tr("Agregate qualification layers according to current renderers.")
         str += self.tr("Each rendering class is replaced by ")
         return str
-        
+
     def initAlgorithm(self, config=None):
         self.addParameter(
             QgsProcessingParameterMultipleLayers(
@@ -869,7 +869,7 @@ class AgregateCriterias(ClassifySymbology):
             QgsProcessingParameterVectorDestination(
                 self.OUTPUT,
                 self.tr("Output layer")))
-    
+
     def processAlgorithm(self,parameters,context,feedback):
         # Parameters
         input_layers = self.parameterAsLayerList(parameters,self.INPUTS,context)
@@ -928,8 +928,8 @@ class AgregateCriterias(ClassifySymbology):
         self.fieldname = agr_fieldname
         mf.setCurrentStep(nb_layers * 2 + 1)#2)
         return { self.OUTPUT: self.output }
-        
-        
+
+
     # Apply unique values renderer
     def postProcessAlgorithm(self,context,feedback):
         out_layer = QgsProcessingUtils.mapLayerFromString(self.output,context)

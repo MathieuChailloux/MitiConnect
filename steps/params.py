@@ -53,7 +53,7 @@ class ParamsModel(abstract_model.NormalizingParamsModel):
         self.distParam = 1000
         self.probaParam = 0
         self.linksetMaxFlag = True
-        self.linksetMaxCoeff = 2
+        self.linksetMaxCoeff = 2.0
         # self.workspace = None
         # self.extentLayer = None
         # self.resolution = 0.0

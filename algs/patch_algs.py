@@ -27,23 +27,27 @@ from abc import abstractmethod
 
 try:
     import numpy as np
-except:
+except ImportError:
     pass
+try:
+    import scipy
+    from scipy import ndimage
+    import_scipy_ok = True
+except ImportError:
+    import_scipy_ok = False
 try:
     from osgeo import gdal
 except ImportError:
     import gdal
-    
+
 from qgis.core import (
     QgsProcessingUtils,
     QgsProcessingException,
     QgsProcessingMultiStepFeedback,
-    QgsProcessingParameterExtent,
     QgsProcessingParameterNumber,
     QgsProcessingParameterString,
     QgsProcessingParameterRasterDestination,
     QgsProcessingParameterRasterLayer,
-    QgsProcessingParameterMapLayer,
     QgsProcessingParameterBoolean
 )
 
@@ -56,17 +60,18 @@ from ..qgis_lib_mc import (
 )
 
 from ..qgis_lib_mc.qt_compatibility import (
-    DATA_BYTE,
-    NUMBER_DOUBLE,
-    SOURCE_VECTOR_POLYGON)
+    NUMBER_DOUBLE
+)
+
 
 class PatchAlgorithm(qgsUtils.BaseProcessingAlgorithm):
 
     def group(self):
         return self.tr("Patch utils (raster)")
+
     def groupId(self):
         return 'patch'
-        
+
     def debugRaster(self,feedback,arr,inputPath,outName,
             nodata=-9999,type=gdal.GDT_Float32):
         if self.DEBUG:
@@ -76,137 +81,17 @@ class PatchAlgorithm(qgsUtils.BaseProcessingAlgorithm):
             feedback.pushDebugInfo(outName + "path = " + str(outPath))
             qgsUtils.exportRaster(arr,inputPath,outPath,nodata=nodata,type=type)
 
-class DistanceToBorderVector(PatchAlgorithm):
-
-    ALG_NAME = 'distanceToBorderVector'
-    
-    EXTENT = 'EXTENT'
-    RESOLUTION = 'RESOLUTION'
-    
-    def displayName(self):
-        return self.tr("Distance to borders (vector)")
-        
-    def shortHelpString(self):
-        return self.tr("Distance to border")
-        
-    def initAlgorithm(self, config=None, report_opt=True):
-        self.addParameter(QgsProcessingParameterMapLayer(
-            self.INPUT,
-            "Input landuse layer",
-            types=[SOURCE_VECTOR_POLYGON]))
-        self.addParameter(QgsProcessingParameterExtent(
-            self.EXTENT,
-            "Output extent"))
-        self.addParameter(QgsProcessingParameterNumber(
-            self.RESOLUTION,
-            "Output resolution",
-            defaultValue=10.0,
-            type=NUMBER_DOUBLE))
-        self.addParameter(QgsProcessingParameterRasterDestination(
-            self.OUTPUT,
-            self.tr("Output layer")))
-            
-    def processAlgorithm(self,parameters,context,feedback):
-        input = self.parameterAsMapLayer(parameters,self.INPUT,context)
-        if input is None:
-            raise QgsProcessingException(self.invalidRasterError(parameters, self.INPUT))
-        extent = self.parameterAsExtent(parameters,self.EXTENT,context)
-        resolution = self.parameterAsDouble(parameters,self.RESOLUTION,context)
-        output = self.parameterAsOutputLayer(parameters, self.OUTPUT, context)
-        # Processing
-        border_path = self.mkTmpPath('borders.gpkg')
-        # type = 2 <=> LineString
-        qgsTreatments.convertGeomType(input,2,border_path,context,feedback)
-        border_raster_path = self.mkTmpPath('borders.tif')
-        qgsTreatments.applyRasterization(border_path,border_raster_path,
-            extent,resolution,burn_val=1,out_type=DATA_BYTE,
-            context=context,feedback=feedback)
-
-   
-
-class DistanceToBorderRaster(PatchAlgorithm):
-
-    ALG_NAME = 'distanceToBorderRaster'
-    
-    def displayName(self):
-        return self.tr("Distance to borders (Raster)")
-        
-    def shortHelpString(self):
-        return self.tr("Distance for each pixel to patch border.")
-        
-    def initAlgorithm(self, config=None, report_opt=True):
-        self.addParameter(QgsProcessingParameterRasterLayer(
-            self.INPUT,
-            "Input landuse layer"))
-        self.addParameter(QgsProcessingParameterRasterDestination(
-            self.OUTPUT,
-            self.tr("Output layer")))
-            
-    def processAlgorithm(self,parameters,context,feedback):
-        input = self.parameterAsRasterLayer(parameters,self.INPUT,context)
-        if input is None:
-            raise QgsProcessingException(self.invalidRasterError(parameters, self.INPUT))
-        output = self.parameterAsOutputLayer(parameters, self.OUTPUT, context)
-        # Processing
-        extent = input.extent()
-        input_nodata = input.dataProvider().sourceNoDataValue(1)
-        unique_vals = qgsTreatments.getRasterUniqueVals(input,feedback)
-        nb_vals = len(unique_vals)
-        mf = QgsProcessingMultiStepFeedback(nb_vals * 2 + 2, feedback)
-        prox_layers = []
-        mf.pushDebugInfo("classes = " + str(unique_vals))
-        for count, v in enumerate(unique_vals,start=0):
-            classes = list(unique_vals)
-            classes.remove(v)
-            mf.pushDebugInfo("classes = " + str(classes))
-            classes_str = ",".join([str(c) for c in classes])
-            mf.pushDebugInfo("classes_str = " + str(classes_str))
-            prox_v_path = self.mkTmpPath("proximity_" + str(v) + ".tif")
-            qgsTreatments.applyProximity(input,prox_v_path,classes=classes_str,context=context,feedback=mf)
-            mf.setCurrentStep(count * 2 + 1)
-            prox_vnull_path = self.mkTmpPath("proximity_" + str(v) + "_null.tif")
-            # expr_v = "logical_and(A != " + str(v) + ", A != " + str(input_nodata) + ") * B"
-            # qgsTreatments.applyRasterCalcAB(input,prox_v_path,prox_vnull_path,expr_v,
-                # nodata_val=0,context=context,feedback=mf)
-            extract_params = { RasterSelectionByValue.INPUT : prox_v_path,
-                RasterSelectionByValue.OPERATOR : 2,
-                RasterSelectionByValue.VALUE : 0,
-                RasterSelectionByValue.OUTPUT : prox_vnull_path
-            }
-            processing.run("MitiConnect:" + RasterSelectionByValue.ALG_NAME,
-                extract_params,context=context,feedback=mf)
-            prox_layers.append(prox_vnull_path)
-            # qgsUtils.removeRaster(prox_v_path)
-            mf.setCurrentStep(count * 2 + 2)
-        min_prox_path = self.mkTmpPath("min_prox.tif")
-        qgsTreatments.applyRSeries(prox_layers,4,min_prox_path,
-            context=context,feedback=mf)
-        mf.setCurrentStep(nb_vals+1)
-        expr = "((A != " + str(input_nodata) + ") * B)"
-        qgsTreatments.applyRasterCalcAB(input,min_prox_path,output,expr,
-            nodata_val=0,context=context,feedback=mf)
-        mf.setCurrentStep(nb_vals+2)
-        return { self.OUTPUT : output }
-        
-        
-try:
-    import scipy
-    from scipy import ndimage
-    import_scipy_ok = True
-except ImportError:
-    import_scipy_ok = False
-    
 
 class LabelPatches(PatchAlgorithm):
 
     ALG_NAME = 'labelPatches'
-    
+
     def displayName(self):
         return self.tr("Label patches")
-        
+
     def shortHelpString(self):
         return self.tr("Patch labelling")
-        
+
     def initAlgorithm(self, config=None, report_opt=True):
         self.addParameter(QgsProcessingParameterRasterLayer(
             self.INPUT,
@@ -214,13 +99,12 @@ class LabelPatches(PatchAlgorithm):
         self.addParameter(QgsProcessingParameterRasterDestination(
             self.OUTPUT,
             self.tr("Output layer")))
-            
+
     def processAlgorithm(self,parameters,context,feedback):
         # Import scipy
         if not utils.scipyIsInstalled():
             msg = "Scipy (python library) import failed. You can install it through OSGEO installer"
             raise QgsProcessingException(msg)
-        import scipy
         # Parse params
         input = self.parameterAsRasterLayer(parameters,self.INPUT,context)
         if input is None:
@@ -242,27 +126,25 @@ class LabelPatches(PatchAlgorithm):
             mf.pushDebugInfo("labeled_array = " + str(labeled_array))
             labeled_array[array==c] += prev_nb_patches
             mf.pushDebugInfo("labeled_array = " + str(labeled_array))
-            tmp_path = self.mkTmpPath("labeled_" + str(c) + ".tif")
-            # qgsUtils.exportRaster(res_array,input_path,tmp_path)
             res_array = np.add(res_array,labeled_array)
             mf.pushDebugInfo("res_array = " + str(res_array))
             prev_nb_patches += nb_patches
             mf.setCurrentStep(count)
         qgsUtils.exportRaster(res_array,input_path,output,nodata=0,type=gdal.GDT_UInt32)
         return {self.OUTPUT : output}
-    
+
 
 class PatchSizeRaster(PatchAlgorithm):
 
     ALG_NAME = 'patchSizeRaster'
     LABELLED = 'LABELLED'
-    
+
     def displayName(self):
         return self.tr("Patch size")
-        
+
     def shortHelpString(self):
         return self.tr("Computes patch size (pixel value = pixel patch size)")
-        
+
     def initAlgorithm(self, config=None, report_opt=True):
         self.addParameter(QgsProcessingParameterRasterLayer(
             self.INPUT,
@@ -276,13 +158,12 @@ class PatchSizeRaster(PatchAlgorithm):
         self.addParameter(QgsProcessingParameterRasterDestination(
             self.OUTPUT,
             self.tr("Output layer")))
-            
+
     def processAlgorithm(self,parameters,context,feedback):
         # Import scipy
         if not utils.scipyIsInstalled():
             msg = "Scipy (python library) import failed. You can install it through OSGEO installer"
             raise QgsProcessingException(msg)
-        import scipy
         # Parse params
         input = self.parameterAsRasterLayer(parameters,self.INPUT,context)
         if input is None:
@@ -298,16 +179,16 @@ class PatchSizeRaster(PatchAlgorithm):
             label_params = { LabelPatches.INPUT : input,
                 LabelPatches.OUTPUT : labelled_path }
             processing.run("MitiConnect:" + LabelPatches.ALG_NAME,
-                label_params,context=context,feedback=feedback)
+                label_params, context=context, feedback=feedback)
         classes, array = qgsUtils.getRasterValsAndArray(labelled_path)
         # Labelling new
-        #Computing size new
+        # Computing size new
         values, counts = np.unique(array, return_counts=True)
-        replacer = { v : c for v, c in zip(values,counts)}
+        # replacer = { v : c for v, c in zip(values,counts)}
         val_arr = np.array(values)
         count_arr = np.array(counts)
-        mapping_arr = np.zeros(val_arr.max()+1,dtype=count_arr.dtype)
-        mapping_arr[val_arr]= count_arr
+        mapping_arr = np.zeros(val_arr.max()+1, dtype=count_arr.dtype)
+        mapping_arr[val_arr] = count_arr
         feedback.pushDebugInfo("mapping_arr = " + str(mapping_arr))
         res_array = mapping_arr[array]
         res_array[array == 0] = 0
@@ -318,58 +199,21 @@ class PatchSizeRaster(PatchAlgorithm):
             # nb_pix = np.count_nonzero(array == c)
             # res_array[array==c] = nb_pix
             # mf.setCurrentStep(count)
-        qgsUtils.exportRaster(res_array,input_path,output,nodata=0,type=gdal.GDT_UInt32)
+        qgsUtils.exportRaster(res_array, input_path, output,
+            nodata=0, type=gdal.GDT_UInt32)
         return {self.OUTPUT : output}
-        
 
-class NeighboursCount(PatchAlgorithm):
 
-    ALG_NAME = 'neigboursCount'
-    
-    def displayName(self):
-        return self.tr("Neigbours count")
-        
-    def shortHelpString(self):
-        return self.tr("Computes for each pixel the number of immediate neighbours of same value")
-    
-    def initAlgorithm(self, config=None, report_opt=True):
-        self.addParameter(QgsProcessingParameterRasterLayer(
-            self.INPUT,
-            "Input layer"))
-        self.addParameter(QgsProcessingParameterRasterDestination(
-            self.OUTPUT,
-            self.tr("Output layer")))
-            
-    def processAlgorithm(self,parameters,context,feedback):
-        input = self.parameterAsRasterLayer(parameters,self.INPUT,context)
-        if input is None:
-            raise QgsProcessingException(self.invalidRasterError(parameters, self.INPUT))
-        output = self.parameterAsOutputLayer(parameters, self.OUTPUT, context)
-        # Processing
-        in_path = qgsUtils.pathOfLayer(input)
-        in_nodata = input.dataProvider().sourceNoDataValue(1)
-        classes, array = qgsUtils.getRasterValsAndArray(in_path)
-        struct = ndimage.generate_binary_structure(2,1)
-        nb_neighbours_arr = ndimage.generic_filter(array,
-            self.countNeighbours,footprint=struct, mode="constant",cval=in_nodata)
-        qgsUtils.exportRaster(nb_neighbours_arr,input.source(),output)
-        return {self.OUTPUT : output}
-            
-    def countNeighbours(self,array):
-        cell_val = array[2]
-        return np.count_nonzero(array == cell_val) - 1
-        
-    
 class ExtractPatchesR(PatchAlgorithm):
 
     ALG_NAME = 'extractPatchesR'
-        
+
     VALUES = 'VALUES'
     SURFACE = 'SURFACE'
-            
+
     def displayName(self):
         return self.tr('Extract patches (Raster to Raster)')
-    
+
     def shortHelpString(self):
         s = "Extract patches from land use raster layer according to"
         s += " specified land use types and minimum surface."
@@ -395,7 +239,7 @@ class ExtractPatchesR(PatchAlgorithm):
             QgsProcessingParameterRasterDestination(
                 self.OUTPUT,
                 self.tr("Output layer")))
-                
+ 
     def processAlgorithm(self,parameters,context,feedback):
         # Check numpy dependency
         if not utils.numpyIsInstalled():
@@ -454,4 +298,3 @@ class ExtractPatchesR(PatchAlgorithm):
             qgsUtils.exportRaster(size_arr,input.source(),output,nodata=0,type=gdal.GDT_Byte)
         # return
         return { 'OUTPUT' : output }
-        

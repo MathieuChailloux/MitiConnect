@@ -80,6 +80,10 @@ class MitiConnectProvider(GraphabProvider):
             # Patch algs
             LabelPatches(),
             PatchSizeRaster(),
+            PatchAreaWindow(),
+            PatchSizeWindowRedistrib(),
+            ConnectivityIndex(),
+            QuantileDistance(),
             ExtractPatchesR(),
             ExtractPatchesRV(),
             ExtractPatchesV(),

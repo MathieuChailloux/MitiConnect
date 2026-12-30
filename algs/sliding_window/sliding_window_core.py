@@ -20,7 +20,7 @@ import numpy as np
 try:
     from scipy import ndimage
     SCIPY_IMPORT_OK = True
-except:
+except ImportError:
     SCIPY_IMPORT_OK = False
 
 
@@ -324,13 +324,14 @@ def _get_kernels():
     if "k" not in _kernels:
         try:
             from numba import njit
+        except (ImportError, OSError) as exc:
+            _kernels["k"] = None
+        else:
             _kernels["k"] = {
                 "patch_area": njit(_patch_area_kernel),
                 "isolation": njit(_isolation_kernel),
                 "quantile": njit(_quantile_kernel),
             }
-        except Exception:
-            _kernels["k"] = None
     return _kernels["k"]
 
 
@@ -339,12 +340,15 @@ def _run(name, fast_args, fallback):
     global last_backend
     kernels = _get_kernels()
     if kernels is not None:
+        from numba.errors import NumbaError
+        kernel = kernels[name]  # hors du try : un nom erroné doit lever KeyError
         try:
-            res = kernels[name](*fast_args)
+            res = kernel(*fast_args)
+        except NumbaError:
+            pass
+        else:
             last_backend = "numba"
             return res
-        except Exception:
-            pass    # compilation/runtime failure : use the fallback
     last_backend = "scipy"
     return fallback()
 

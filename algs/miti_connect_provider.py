@@ -35,6 +35,7 @@ from ..graphab4qgis.processing.CalculateCorridor import CalculateCorridor
 from ..graphab4qgis.processing.CreateGraph import CreateGraph
 from ..graphab4qgis.processing.CalculateLocalMetric import CalculateLocalMetric
 from ..graphab4qgis.processing.CalculateGlobalMetric import CalculateGlobalMetric
+from ..graphab4qgis.processing.CalculateDeltaMetric import CalculateDeltaMetric
 from ..graphab4qgis.processing.GraphabProvider import GraphabProvider
 
 from .sliding_window.sliding_window_core import SCIPY_IMPORT_OK
@@ -47,8 +48,6 @@ from .sliding_window.sliding_window_algs import (
     ConnectivityIndexHabPatch
 )
 from .patch_algs import (
-    DistanceToBorderVector,
-    DistanceToBorderRaster,
     LabelPatches,
     PatchSizeRaster,
     ExtractPatchesR)
@@ -74,18 +73,13 @@ class MitiConnectProvider(GraphabProvider):
             CalculateCorridor(self.plugin),
             CreateGraph(self.plugin),
             CalculateLocalMetric(self.plugin),
-            CalculateGlobalMetric(self.plugin)]
+            CalculateGlobalMetric(self.plugin),
+            CalculateDeltaMetric(self.plugin)]
         # Qualif algs
         self.alglist += [
             # Patch algs
-            DistanceToBorderRaster(),
             LabelPatches(),
             PatchSizeRaster(),
-            PatchAreaWindow(),
-            PatchSizeWindowRedistrib(),
-            ConnectivityIndex(),
-            QuantileDistance(),
-            NeighboursCount(),
             ExtractPatchesR(),
             ExtractPatchesRV(),
             ExtractPatchesV(),
@@ -144,6 +138,8 @@ class MitiConnectProvider(GraphabProvider):
         javacmd = self.getJavaCommand(False)
         ProcessingConfig.addSetting(Setting(self.name(), 'JAVA_GRAPHAB',
             self.plugin.translate('py', 'Java path executable'), javacmd))
+        # restore the values chosen in a previous session
+        ProcessingConfig.readSettings()
         self.refreshAlgorithms()
         return True
 

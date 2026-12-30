@@ -29,10 +29,13 @@ from qgis.core import (QgsCoordinateReferenceSystem, QgsRectangle, QgsProject,
                        QgsCoordinateTransform, QgsProcessingUtils)
 from qgis.gui import QgsFileWidget
 from qgis.PyQt.QtCore import QVariant, QAbstractTableModel, QModelIndex, Qt, QCoreApplication
-from qgis.PyQt.QtWidgets import QAbstractItemView, QFileDialog, QHeaderView
+from qgis.PyQt.QtWidgets import (QAbstractItemView, QFileDialog, QHeaderView,
+                                 QComboBox, QLabel)
+from processing.core.ProcessingConfig import ProcessingConfig
 
 from ..qgis_lib_mc import utils, qgsUtils, qgsTreatments, abstract_model
 from ..graphab4qgis import GraphabPlugin
+from ..graphab4qgis import graphab_compat
 
 # BioDispersal global parameters
 
@@ -53,7 +56,7 @@ class ParamsModel(abstract_model.NormalizingParamsModel):
         self.distParam = 1000
         self.probaParam = 0
         self.linksetMaxFlag = True
-        self.linksetMaxCoeff = 2
+        self.linksetMaxCoeff = 2.0
         # self.workspace = None
         # self.extentLayer = None
         # self.resolution = 0.0
@@ -117,8 +120,25 @@ class ParamsConnector:
         self.dlg.paramsView.setHorizontalScrollMode(QAbstractItemView.ScrollPerPixel)
         self.dlg.paramsCrs.setCrs(defaultCrs)
 
+    def initGraphabVersion(self):
+        """Choice of the Graphab version used to create new projects"""
+        layout = self.dlg.gridLayout_20
+        row = layout.rowCount()
+        self.graphabVersion = QComboBox(self.dlg.graphabParamsGroup_2)
+        self.graphabVersion.addItem("2.8", graphab_compat.V2_DEFAULT)
+        self.graphabVersion.addItem("3.0", graphab_compat.V3_DEFAULT)
+        current = ProcessingConfig.getSetting('GRAPHAB_VERSION') or graphab_compat.V2_DEFAULT
+        self.graphabVersion.setCurrentIndex(1 if graphab_compat.major(current) >= 3 else 0)
+        self.graphabVersion.currentIndexChanged.connect(self.setGraphabVersion)
+        layout.addWidget(QLabel("Version", self.dlg.graphabParamsGroup_2), row, 0)
+        layout.addWidget(self.graphabVersion, row, 1)
+
+    def setGraphabVersion(self, index):
+        ProcessingConfig.setSettingValue('GRAPHAB_VERSION', self.graphabVersion.itemData(index))
+
     def connectComponents(self):
         self.dlg.paramsView.setModel(self.model)
+        self.initGraphabVersion()
         self.dlg.rasterResolution.valueChanged.connect(self.model.setResolution)
         self.dlg.extentLayer.setStorageMode(QgsFileWidget.GetFile)
         self.dlg.extentLayer.fileChanged.connect(self.model.setExtentLayer)

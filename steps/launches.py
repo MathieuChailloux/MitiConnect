@@ -34,6 +34,7 @@ from ..qgis_lib_mc.abstract_model import DictItem, DictModel, TableToDialogConne
 from ..qgis_lib_mc.qgsTreatments import applyProcessingAlg
 from ..qgis_lib_mc import qgsTreatments, qgsUtils, feedbacks, styles
 from ..ui.plot_window import PlotWindow
+from ..graphab4qgis import graphab_compat
 from ..qgis_lib_mc.qt_compatibility import *
 
 # Graphab utils
@@ -111,8 +112,11 @@ def computeGlobalMetric(project,graphName,metricName=0,unit=0,
         d=d,p=p,localMetric=False,feedback=feedback)
 
 def getRegression(layer):
-    distArr = [f["Dist"] for f in layer.getFeatures()]
-    distMArr = [f["DistM"] for f in layer.getFeatures()]
+    # field names are 'Dist'/'DistM' in Graphab 2 and 'dist'/'distm' in Graphab 3
+    dist = layer.fields().lookupField("Dist")
+    distM = layer.fields().lookupField("DistM")
+    distArr = [f[dist] for f in layer.getFeatures()]
+    distMArr = [f[distM] for f in layer.getFeatures()]
     # res = numpy.polyfit(distArr,distMArr,1)
     res = numpy.polyfit(distMArr,distArr,1)
     utils.debug("distArr = {}".format(distArr))
@@ -358,8 +362,8 @@ class LaunchModel(DictModel):
         return self.getItemOutBase(item,suffix="dispersal")
     def getItemPatchFile(self,item):
         baseDir = self.getItemGraphabProjectDir(item)
-        outBname = "patches.tif"
-        return self.normPath(joinPath(baseDir,outBname))
+        version = graphab_compat.project_major(self.getItemGraphabProjectFile(item))
+        return self.normPath(graphab_compat.patches_raster(baseDir,version))
     def getItemStartFile(self,item):
         return self.getItemOutBase(item,suffix="start")
 
@@ -895,9 +899,9 @@ class LaunchModel(DictModel):
         scName, spName = item.getScSpNames()
         projName = self.getItemGraphabProjectName(item)
         project = self.getItemGraphabProjectFile(item)
-        gProj = self.pluginModel.graphabPlugin.getProject(projName)
         graphName = self.getItemGraphName(item)
         self.pluginModel.loadProject(project)
+        gProj = self.pluginModel.graphabPlugin.getProject(projName)
         self.checkGraph(gProj,graphName)
         l, g, d, p = self.pluginModel.paramsModel.getGraphabParams()
         self.feedback.pushDebugInfo("g = " + str(g))

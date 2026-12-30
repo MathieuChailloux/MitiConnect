@@ -7,6 +7,6 @@
     <icon>icons/icon.png</icon>
     <author_name>Mathieu Chailloux</author_name>
     <homepage>https://github.com/MathieuChailloux/MitiConnect</homepage>
-    <download_url>https://github.com/MathieuChailloux/MitiConnect/releases/download/v2.0.1/MitiConnect.zip</download_url>
+    <download_url>https://github.com/MathieuChailloux/MitiConnect/releases/download/v2.0.2/MitiConnect.zip</download_url>
   </pyqgis_plugin>
 </plugins>

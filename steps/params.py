@@ -52,6 +52,7 @@ class ParamsModel(abstract_model.NormalizingParamsModel):
         self.parser_name = "ParamsModel"
         self.is_runnable = False
         self.localMetric = 0
+        self.deltaObjects = 2  # patches and links
         self.globalMetric = 1
         self.distParam = 1000
         self.probaParam = 0
@@ -99,6 +100,9 @@ class ParamsModel(abstract_model.NormalizingParamsModel):
         self.linksetMaxFlag = isChecked
     def setLinksetMaxCoeff(self,val):
         self.linksetMaxCoeff = val
+    def setDeltaObjects(self,val):
+        self.deltaObjects = val
+
     def getLocalMetricStr(self):
         names = GraphabPlugin.GraphabPlugin.LMETRICS
         return names[self.localMetric]
@@ -133,12 +137,34 @@ class ParamsConnector:
         layout.addWidget(QLabel("Version", self.dlg.graphabParamsGroup_2), row, 0)
         layout.addWidget(self.graphabVersion, row, 1)
 
+    def setGraphabRowsHeight(self, height=22):
+        """Minimum height of the Graphab parameters rows. The group and the frames
+        containing it follow, as they have no fixed minimum height."""
+        layout = self.dlg.gridLayout_20
+        for row in range(layout.rowCount()):
+            layout.setRowMinimumHeight(row, height)
+
+    def initDeltaObjects(self):
+        """Elements on which the delta metric is calculated"""
+        layout = self.dlg.gridLayout_20
+        row = layout.rowCount()
+        self.deltaObjects = QComboBox(self.dlg.graphabParamsGroup_2)
+        # same order as the OBJECTS parameter of the delta_metric algorithm
+        self.deltaObjects.addItems([self.tr("Patches"), self.tr("Links"),
+                                    self.tr("Patches and links")])
+        self.deltaObjects.setCurrentIndex(self.model.deltaObjects)
+        self.deltaObjects.currentIndexChanged.connect(self.model.setDeltaObjects)
+        layout.addWidget(QLabel("Delta", self.dlg.graphabParamsGroup_2), row, 0)
+        layout.addWidget(self.deltaObjects, row, 1)
+
     def setGraphabVersion(self, index):
         ProcessingConfig.setSettingValue('GRAPHAB_VERSION', self.graphabVersion.itemData(index))
 
     def connectComponents(self):
         self.dlg.paramsView.setModel(self.model)
+        self.initDeltaObjects()
         self.initGraphabVersion()
+        self.setGraphabRowsHeight()
         self.dlg.rasterResolution.valueChanged.connect(self.model.setResolution)
         self.dlg.extentLayer.setStorageMode(QgsFileWidget.GetFile)
         self.dlg.extentLayer.fileChanged.connect(self.model.setExtentLayer)

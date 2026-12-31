@@ -44,6 +44,8 @@ except ModuleNotFoundError:
     # get qpip plugin and run check
     pass
 
+from qgis.gui import QgsDockWidget
+from qgis.PyQt.QtCore import Qt
 from .miti_connect_dialog import MitiConnectDialog
 
 from .algs.miti_connect_provider import MitiConnectProvider
@@ -166,6 +168,11 @@ class MitiConnect:
         # Check if plugin was started the first time in current QGIS session
         # Must be set in initGui() to survive plugin reloads
         self.first_start = None
+
+        # dock widget holding the plugin window, created on first use
+        self.dock = None
+        self.dlg = None
+        self.previousExcepthook = None
 
         # global sys.modules
         # if backup_modules is None:
@@ -291,6 +298,13 @@ class MitiConnect:
         # self.provider.unload()
         # print("unload")
         # print("unload 1 modules " + str(sys.modules))
+        if self.dock is not None:
+            # give back the error handler replaced by the plugin
+            sys.excepthook = self.previousExcepthook
+            self.iface.removeDockWidget(self.dock)
+            self.dock.deleteLater()
+            self.dock = None
+            self.dlg = None
         for action in self.actions:
             self.iface.removePluginMenu(
                 self.pluginName,
@@ -305,31 +319,33 @@ class MitiConnect:
 
 
     def run(self):
-        """Run method that performs all the real work"""
+        """Show the plugin dock, created on the first call. Closing the dock only
+        hides it: the MitiConnect project stays loaded."""
+        if self.dock is None:
+            self.createDock()
+        self.dock.setUserVisible(True)
 
-        # Create the dialog with elements (after translation) and keep reference
-        # Only create GUI ONCE in callback, so that it will only load when the plugin is started
-        # if self.first_start == True:
-            # self.first_start = False
+    def createDock(self):
         self.provider.checkJavaInstalled()
         from .miti_connect_dialog import MitiConnectDialog
-        self.dlg = MitiConnectDialog(self.graphabPlugin)
-        # print("reload modules = " + str(sys.modules))
+        dlg = MitiConnectDialog(self.graphabPlugin, parent=self.iface.mainWindow())
+        # the dialog is embedded in the dock instead of being a window
+        dlg.setWindowFlags(Qt.WindowType.Widget)
 
-        self.dlg.initTabs()
-        self.dlg.connectComponents()
-        # show the dialog
-        self.dlg.show()
+        dlg.initTabs()
+        self.previousExcepthook = sys.excepthook
+        dlg.connectComponents()
+
+        dock = QgsDockWidget("MitiConnect", self.iface.mainWindow())
+        dock.setObjectName("MitiConnectDock")
+        dock.setWidget(dlg)
+        self.iface.addDockWidget(Qt.DockWidgetArea.RightDockWidgetArea, dock)
+        self.dlg, self.dock = dlg, dock
+        # initial width, the dock can then be resized
+        self.iface.mainWindow().resizeDocks([dock], [520], Qt.Orientation.Horizontal)
+
         # Debug java paths
-
         if sys.platform == 'win32':  # winreg only exists on Windows
-            self.dlg.feedback.pushInfo("java homes = " + str(self.provider.getJavaHomesWin()))
-            self.dlg.feedback.pushInfo("PATH = " + str(self.provider.getenv_system("PATH").split(os.pathsep)))
-            self.dlg.feedback.pushInfo("java = " + str(self.provider.getJavaWin('javaw.exe')))
-        # Run the dialog event loop
-        result = self.dlg.exec()
-        # See if OK was pressed
-        if result:
-            # Do something useful here - delete the line containing pass and
-            # substitute with your code.
-            pass
+            dlg.feedback.pushInfo("java homes = " + str(self.provider.getJavaHomesWin()))
+            dlg.feedback.pushInfo("PATH = " + str(self.provider.getenv_system("PATH").split(os.pathsep)))
+            dlg.feedback.pushInfo("java = " + str(self.provider.getJavaWin('javaw.exe')))

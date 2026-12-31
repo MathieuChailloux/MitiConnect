@@ -111,6 +111,18 @@ def computeGlobalMetric(project,graphName,metricName=0,unit=0,
     return computeMetric(project,graphName,metricName=metricName,unit=unit,
         d=d,p=p,localMetric=False,feedback=feedback)
 
+def computeDeltaMetric(project,graphName,metricName=0,unit=0,
+        d=1000,p=0,objects=2,feedback=None):
+    params = { 'DISTUNIT' : unit,
+        'DPARAMETER' : d,
+        'GRAPHNAME' : graphName,
+        'INPUT' : project,
+        'METRICSNAME' : metricName,
+        'OBJECTS' : objects,
+        'PPARAMETER' : p }
+    return applyProcessingAlg(PROVIDER,'delta_metric',params,
+        feedback=feedback,onlyOutput=False)
+
 def getRegression(layer):
     # field names are 'Dist'/'DistM' in Graphab 2 and 'dist'/'distm' in Graphab 3
     dist = layer.fields().lookupField("Dist")
@@ -893,6 +905,33 @@ class LaunchModel(DictModel):
         # patch_layer.triggerRepaint()
         return val
 
+    def computeDeltaMetric(self,item,eraseFlag=False,feedback=None):
+        """Delta of the selected global metric. Always calculated again, so that
+        the values never come from a previous graph."""
+        if feedback is None:
+            feedback = self.feedback
+        projName = self.getItemGraphabProjectName(item)
+        project = self.getItemGraphabProjectFile(item)
+        graphName = self.getItemGraphName(item)
+        self.pluginModel.loadProject(project)
+        gProj = self.pluginModel.graphabPlugin.getProject(projName)
+        self.checkGraph(gProj,graphName)
+        l, g, d, p = self.pluginModel.paramsModel.getGraphabParams()
+        metricStr = "delta_" + self.pluginModel.paramsModel.getGlobalMetricStr()
+        maxDispCost = self.getMaxDispCost(item,feedback)
+        # p = 0.05 for the max dispersal distance, expressed in cost unit
+        res = computeDeltaMetric(project,graphName,metricName=g,
+            unit=1,d=maxDispCost,p=1,
+            objects=self.pluginModel.paramsModel.deltaObjects,feedback=feedback)
+        files = [res[k] for k in ('OUTPUT_PATCHES','OUTPUT_LINKS') if k in res]
+        if not files:
+            feedback.user_error("No delta metric result for graph " + graphName)
+        # Update table
+        self.addField(metricStr)
+        item.dict[metricStr] = ", ".join(os.path.basename(f) for f in files)
+        self.layoutChanged.emit()
+        return files
+
     def computeGlobalMetric(self,item,eraseFlag=False,feedback=None):
         if feedback is None:
             feedback = self.feedback
@@ -992,6 +1031,7 @@ class LaunchConnector(TableToDialogConnector):
         self.dlg.graphRun.clicked.connect(self.graphabGraphRun)
         self.dlg.dispersalRun.clicked.connect(self.computeDispersal)
         self.dlg.localMetricsRun.clicked.connect(self.computeLocalMetric)
+        self.dlg.deltaMetricsRun.clicked.connect(self.computeDeltaMetric)
         self.dlg.compareScenariosRun.clicked.connect(self.computeGlobalMetric)
         self.dlg.reloadButton.clicked.connect(self.model.reloadErase)
         # self.model.pluginModel.speciesModel.layoutChanged.connect(self.reload)
@@ -1195,6 +1235,11 @@ class LaunchConnector(TableToDialogConnector):
         self.feedback.beginSection("Computing local metric(s)")
         self.checkJavaInstalled()
         self.iterateRunExtent(self.model.computeLocalMetric)
+        self.feedback.endSection()
+    def computeDeltaMetric(self):
+        self.feedback.beginSection("Computing delta metric(s)")
+        self.checkJavaInstalled()
+        self.iterateRunExtent(self.model.computeDeltaMetric)
         self.feedback.endSection()
     def computeGlobalMetric(self):
         self.feedback.beginSection("Computing global metric(s)")

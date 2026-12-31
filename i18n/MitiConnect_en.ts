@@ -531,6 +531,18 @@
 <context>
     <name>MitiConnect</name>
     <message>
+        <source>Patches</source>
+        <translation>Patches</translation>
+    </message>
+    <message>
+        <source>Links</source>
+        <translation>Links</translation>
+    </message>
+    <message>
+        <source>Patches and links</source>
+        <translation>Patches and links</translation>
+    </message>
+    <message>
         <location filename="../miti_connect.py" line="173"/>
         <source>&amp;MitiConnect</source>
         <translation>&amp;MitiConnect</translation>
@@ -566,6 +578,10 @@
 </context>
 <context>
     <name>MitiConnectDialogBase</name>
+    <message>
+        <source>Delta metric</source>
+        <translation>Delta metric</translation>
+    </message>
     <message>
         <location filename="../ui/miti_connect_dialog_base.py" line="1477"/>
         <source>MitiConnect</source>

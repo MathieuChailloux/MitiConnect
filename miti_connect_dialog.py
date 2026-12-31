@@ -54,6 +54,7 @@ from .ui import (
 from . import tabs
 
 from .graphab4qgis.processing import GraphabAlgoProcessing
+from qgis.PyQt.QtCore import Qt
 from .qgis_lib_mc.qt_compatibility import *
 
 # This loads your .ui file so that PyQt can populate your plugin with the elements from Qt Designer
@@ -238,6 +239,10 @@ class MitiConnectDialog(abstract_model.MainDialog,
         self.pluginName = 'MitiConnect'
         self.graphabPlugin = graphabPlugin
 
+    def reject(self):
+        """The window is docked: Escape must not close it, it would leave an
+        empty dock."""
+
     def initTabs(self):
         self.feedback =  feedbacks.ProgressFeedback(self)
         # self.feedback.pushInfo("ERC1 OK")
@@ -269,6 +274,33 @@ class MitiConnectDialog(abstract_model.MainDialog,
     def connectComponents(self):
         super().connectComponents(saveAsFlag=True)
         self.initializeProject.clicked.connect(self.createNewProject)
+        # help below the tabs: most of the height goes to the tabs
+        self.splitter.setStretchFactor(0, 4)
+        self.splitter.setStretchFactor(1, 1)
+        self.splitter.setSizes([600, 150])
+        for view in self.findChildren(QtWidgets.QTableView):
+            if view is not self.paramsView:
+                self.fitColumns(view)
+
+    def fitColumns(self, view, maxWidth=180):
+        """Size the columns on their content, without letting long values (paths)
+        widen the table. The columns can still be resized by hand."""
+        header = view.horizontalHeader()
+        header.setStretchLastSection(True)
+        view.setTextElideMode(Qt.TextElideMode.ElideMiddle)
+        model = view.model()
+        if model is None:
+            return
+
+        def fit(*args):
+            view.resizeColumnsToContents()
+            for column in range(model.columnCount()):
+                view.setColumnWidth(column, min(view.columnWidth(column), maxWidth))
+
+        for signal in (model.layoutChanged, model.modelReset, model.rowsInserted,
+                       model.dataChanged):
+            signal.connect(fit)
+        fit()
 
     def createNewProject(self):
         dlgObj = CreateProjectDialog(parent=self)
